@@ -301,7 +301,7 @@ Buyer posts want ad → Seller sees demand → Seller sources from warehouse
 → Seller gains warehouse access → Cycle continues
 ```
 
-### What We Deliberately Avoided
+### What Was Deliberately Avoided
 
 Following the [Generative Agents](https://github.com/joonspk-research/generative_agents) philosophy:
 
