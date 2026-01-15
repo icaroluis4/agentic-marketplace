@@ -1,0 +1,2026 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created_at": "2026-01-14T21:28:40.336313",
+    "current_step": 1,
+    "max_steps": 2,
+    "total_agents": 10
+  },
+  "simulation": {
+    "current_step": 1,
+    "max_steps": 2,
+    "agent_order": [
+      "victoria_speculator",
+      "margaret_collector",
+      "david_trader",
+      "emma_economic",
+      "james_rich",
+      "michael_clothing",
+      "jennifer_consumer",
+      "rachel_balanced",
+      "richard_books",
+      "christopher_tech"
+    ],
+    "agent_index": 9,
+    "done": true
+  },
+  "marketplace": {
+    "current_step": 0,
+    "listings": {
+      "67af2585": {
+        "id": "67af2585",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "description": "Excellent condition, high-quality device",
+        "asking_price": 450.0,
+        "quantity": 1,
+        "unit_cost": 600.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:25:01.578813",
+        "step_created": 0
+      },
+      "d1d3841e": {
+        "id": "d1d3841e",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+        "asking_price": 40.0,
+        "quantity": 1,
+        "unit_cost": 50.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:25:20.629810",
+        "step_created": 0
+      },
+      "43cc3cc7": {
+        "id": "43cc3cc7",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Don Quixote Special Edition",
+        "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+        "asking_price": 25.0,
+        "quantity": 1,
+        "unit_cost": 30.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:25:20.634347",
+        "step_created": 0
+      },
+      "eae62ce1": {
+        "id": "eae62ce1",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Harry Potter Box Set Hardcover",
+        "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+        "asking_price": 60.0,
+        "quantity": 1,
+        "unit_cost": 80.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:25:20.638344",
+        "step_created": 0
+      },
+      "616578e9": {
+        "id": "616578e9",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Behavioral Economics Book",
+        "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+        "asking_price": 20.0,
+        "quantity": 1,
+        "unit_cost": 25.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:25:20.641344",
+        "step_created": 0
+      },
+      "fbeec6f3": {
+        "id": "fbeec6f3",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Behavioral Economics Book",
+        "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+        "asking_price": 20.0,
+        "quantity": 1,
+        "unit_cost": 25.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:25:20.645352",
+        "step_created": 0
+      },
+      "884aca36": {
+        "id": "884aca36",
+        "seller_id": "james_rich",
+        "seller_name": "James Wilson",
+        "product": "Tag Heuer Watch",
+        "description": "Gently used, excellent condition",
+        "asking_price": 2500.0,
+        "quantity": 1,
+        "unit_cost": 2500.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:27:24.673781",
+        "step_created": 0
+      },
+      "3f2efe79": {
+        "id": "3f2efe79",
+        "seller_id": "james_rich",
+        "seller_name": "James Wilson",
+        "product": "Canon DSLR Camera",
+        "description": "Barely used, great for photography enthusiasts",
+        "asking_price": 1800.0,
+        "quantity": 1,
+        "unit_cost": 1800.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:27:24.676898",
+        "step_created": 0
+      },
+      "2c7c1cb3": {
+        "id": "2c7c1cb3",
+        "seller_id": "james_rich",
+        "seller_name": "James Wilson",
+        "product": "Kindle Paperwhite",
+        "description": "Like new, perfect for book lovers",
+        "asking_price": 450.0,
+        "quantity": 1,
+        "unit_cost": 450.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:27:24.680898",
+        "step_created": 0
+      },
+      "bee43765": {
+        "id": "bee43765",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Leather Jacket",
+        "description": "High-quality leather jacket, excellent condition",
+        "asking_price": 150.0,
+        "quantity": 1,
+        "unit_cost": 200.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:27:41.592295",
+        "step_created": 0
+      },
+      "0279e432": {
+        "id": "0279e432",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Nike Air Shoes",
+        "description": "Gently used Nike Air shoes, perfect for athletes",
+        "asking_price": 120.0,
+        "quantity": 1,
+        "unit_cost": 180.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:27:41.595309",
+        "step_created": 0
+      },
+      "203b2661": {
+        "id": "203b2661",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Leather Handbag",
+        "description": "Stylish leather handbag, great for everyday use",
+        "asking_price": 80.0,
+        "quantity": 1,
+        "unit_cost": 120.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:27:41.599374",
+        "step_created": 0
+      },
+      "3f98ae1f": {
+        "id": "3f98ae1f",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium T-shirt, comfortable and durable",
+        "asking_price": 20.0,
+        "quantity": 1,
+        "unit_cost": 40.0,
+        "status": "active",
+        "created_at": "2026-01-14T21:27:41.602371",
+        "step_created": 0
+      }
+    },
+    "negotiations": {},
+    "completed_transactions": [],
+    "agent_balances": {
+      "christopher_tech": 500.0,
+      "david_trader": 1500.0,
+      "emma_economic": 300.0,
+      "james_rich": 5000.0,
+      "jennifer_consumer": 1000.0,
+      "margaret_collector": 3000.0,
+      "michael_clothing": 800.0,
+      "rachel_balanced": 1200.0,
+      "richard_books": 400.0,
+      "victoria_speculator": 2000.0
+    }
+  },
+  "warehouse": {
+    "name": "Central Warehouse",
+    "restock_interval": 5,
+    "last_restock_step": 0,
+    "catalog": {
+      "Samsung Galaxy S24 Smartphone": {
+        "product": "Samsung Galaxy S24 Smartphone",
+        "market_reference": 850.0,
+        "wholesale_price": 485.62,
+        "stock": 2,
+        "max_stock": 2
+      },
+      "iPhone 14 Smartphone": {
+        "product": "iPhone 14 Smartphone",
+        "market_reference": 1200.0,
+        "wholesale_price": 763.02,
+        "stock": 1,
+        "max_stock": 1
+      },
+      "JBL Bluetooth Headphones": {
+        "product": "JBL Bluetooth Headphones",
+        "market_reference": 180.0,
+        "wholesale_price": 123.68,
+        "stock": 3,
+        "max_stock": 4
+      },
+      "Sony Bluetooth Headphones": {
+        "product": "Sony Bluetooth Headphones",
+        "market_reference": 200.0,
+        "wholesale_price": 161.1,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Galaxy Watch 6 Smartwatch": {
+        "product": "Galaxy Watch 6 Smartwatch",
+        "market_reference": 500.0,
+        "wholesale_price": 274.92,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Portable Charger 20000mAh": {
+        "product": "Portable Charger 20000mAh",
+        "market_reference": 120.0,
+        "wholesale_price": 63.47,
+        "stock": 4,
+        "max_stock": 5
+      },
+      "AirPods Pro": {
+        "product": "AirPods Pro",
+        "market_reference": 350.0,
+        "wholesale_price": 260.12,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Samsung Tablet": {
+        "product": "Samsung Tablet",
+        "market_reference": 600.0,
+        "wholesale_price": 437.56,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Leather Jacket": {
+        "product": "Leather Jacket",
+        "market_reference": 250.0,
+        "wholesale_price": 146.41,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Nike Air Shoes": {
+        "product": "Nike Air Shoes",
+        "market_reference": 220.0,
+        "wholesale_price": 175.57,
+        "stock": 3,
+        "max_stock": 4
+      },
+      "Leather Handbag": {
+        "product": "Leather Handbag",
+        "market_reference": 150.0,
+        "wholesale_price": 115.39,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Premium T-Shirt": {
+        "product": "Premium T-Shirt",
+        "market_reference": 60.0,
+        "wholesale_price": 39.91,
+        "stock": 5,
+        "max_stock": 6
+      },
+      "Harry Potter Box Set Hardcover": {
+        "product": "Harry Potter Box Set Hardcover",
+        "market_reference": 90.0,
+        "wholesale_price": 61.91,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Complete Shakespeare Collection (10 volumes)": {
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "market_reference": 80.0,
+        "wholesale_price": 46.54,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Best-seller Book": {
+        "product": "Best-seller Book",
+        "market_reference": 40.0,
+        "wholesale_price": 28.73,
+        "stock": 6,
+        "max_stock": 8
+      },
+      "Behavioral Economics Book": {
+        "product": "Behavioral Economics Book",
+        "market_reference": 50.0,
+        "wholesale_price": 31.21,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Acoustic Guitar": {
+        "product": "Acoustic Guitar",
+        "market_reference": 400.0,
+        "wholesale_price": 257.81,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Urban Bicycle": {
+        "product": "Urban Bicycle",
+        "market_reference": 600.0,
+        "wholesale_price": 383.8,
+        "stock": 1,
+        "max_stock": 1
+      },
+      "Nespresso Coffee Maker": {
+        "product": "Nespresso Coffee Maker",
+        "market_reference": 300.0,
+        "wholesale_price": 201.26,
+        "stock": 1,
+        "max_stock": 2
+      }
+    }
+  },
+  "want_ads_board": {
+    "ads": {
+      "0b2822cc": {
+        "id": "0b2822cc",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "product": "Leather Handbag",
+        "message": "Looking for a medium-high quality leather handbag, willing to pay a fair price",
+        "created_at": "2026-01-14T21:24:48.680804",
+        "step_created": 0
+      },
+      "6859f2d5": {
+        "id": "6859f2d5",
+        "buyer_id": "jennifer_consumer",
+        "buyer_name": "Jennifer Hayes",
+        "product": "Smartphone",
+        "message": "Looking for a quality smartphone, open to negotiation",
+        "created_at": "2026-01-14T21:24:55.013315",
+        "step_created": 0
+      },
+      "aedde9e9": {
+        "id": "aedde9e9",
+        "buyer_id": "emma_economic",
+        "buyer_name": "Emma Miller",
+        "product": "Bluetooth Headphones",
+        "message": "Looking for a good deal on Bluetooth Headphones for studying",
+        "created_at": "2026-01-14T21:25:07.820769",
+        "step_created": 0
+      },
+      "7e73bf47": {
+        "id": "7e73bf47",
+        "buyer_id": "richard_books",
+        "buyer_name": "Richard Graham",
+        "product": "Bluetooth Headphones",
+        "message": "Looking for a reliable pair of Bluetooth headphones for personal use.",
+        "created_at": "2026-01-14T21:25:20.649356",
+        "step_created": 0
+      }
+    },
+    "ads_by_buyer": {
+      "rachel_balanced": "0b2822cc",
+      "jennifer_consumer": "6859f2d5",
+      "emma_economic": "aedde9e9",
+      "richard_books": "7e73bf47"
+    }
+  },
+  "agents": {
+    "christopher_tech": {
+      "agent_id": "christopher_tech",
+      "name": "Christopher Brown",
+      "balance": 500.0,
+      "inventory": [
+        {
+          "product": "Samsung Galaxy S24 Smartphone",
+          "quantity": 2,
+          "unit_cost": 600.0
+        },
+        {
+          "product": "JBL Bluetooth Headphones",
+          "quantity": 3,
+          "unit_cost": 150.0
+        },
+        {
+          "product": "Galaxy Watch 6 Smartwatch",
+          "quantity": 1,
+          "unit_cost": 400.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "The smartphone market varies a lot - depends on buyer and timing.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Once gave in too much on price and regretted it. Now I evaluate each case.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I like customers who recognize quality, but understand those who need to negotiate.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The Samsung Galaxy S24 is an excellent device, worth every penny.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sometimes it's worth holding the price, sometimes it's worth closing fast. Depends on the situation.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "david_trader": {
+      "agent_id": "david_trader",
+      "name": "David Scott",
+      "balance": 1500.0,
+      "inventory": [
+        {
+          "product": "Sony Bluetooth Headphones",
+          "quantity": 2,
+          "unit_cost": 120.0
+        },
+        {
+          "product": "Portable Charger 20000mAh",
+          "quantity": 3,
+          "unit_cost": 80.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Small margin with high turnover is better than big margin sitting idle.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Before buying, I always think: can I resell this at a profit?",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Lost money holding products too long - now I flip fast.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A seller who needs quick cash is my opportunity.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Good prices don't wait - you have to decide fast.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "emma_economic": {
+      "agent_id": "emma_economic",
+      "name": "Emma Miller",
+      "balance": 300.0,
+      "inventory": [
+        {
+          "product": "Calculus Textbook Stewart",
+          "quantity": 2,
+          "unit_cost": 40.0
+        },
+        {
+          "product": "Old Wired Headphones",
+          "quantity": 1,
+          "unit_cost": 15.0
+        },
+        {
+          "product": "University Backpack",
+          "quantity": 1,
+          "unit_cost": 60.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Got a great discount on a jacket by being persistent.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers usually have some room to negotiate.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The initial price is just the start of the conversation.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I've lost deals by pushing too hard, but I've also gotten great prices that way.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "With a tight budget, every dollar saved makes a difference.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Better not to buy than to pay too much.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "james_rich": {
+      "agent_id": "james_rich",
+      "name": "James Wilson",
+      "balance": 5000.0,
+      "inventory": [
+        {
+          "product": "Tag Heuer Watch",
+          "quantity": 1,
+          "unit_cost": 2500.0
+        },
+        {
+          "product": "Canon DSLR Camera",
+          "quantity": 1,
+          "unit_cost": 1800.0
+        },
+        {
+          "product": "Kindle Paperwhite",
+          "quantity": 1,
+          "unit_cost": 450.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Once spent an hour negotiating a $50 discount. Never again.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers who don't waste my time get my preference.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Quality is more important than price for me.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Bought cheap products before and had headaches - learned my lesson.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "jennifer_consumer": {
+      "agent_id": "jennifer_consumer",
+      "name": "Jennifer Hayes",
+      "balance": 1000.0,
+      "inventory": [
+        {
+          "product": "Old Samsung Tablet",
+          "quantity": 1,
+          "unit_cost": 300.0
+        },
+        {
+          "product": "Urban Bicycle",
+          "quantity": 1,
+          "unit_cost": 400.0
+        },
+        {
+          "product": "Nespresso Coffee Maker",
+          "quantity": 1,
+          "unit_cost": 250.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "I've researched a lot and have a good sense of smartphone prices.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers usually accept negotiation if you're polite.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "It's not worth buying too cheap and having headaches later.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I need to balance my budget with the quality I need.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Samsung quality is usually good, I've had good experiences with the brand.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "margaret_collector": {
+      "agent_id": "margaret_collector",
+      "name": "Margaret Stone",
+      "balance": 3000.0,
+      "inventory": [
+        {
+          "product": "Vintage 1985 Takamine Guitar",
+          "quantity": 1,
+          "unit_cost": 1500.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Rare items are priceless - either you buy them or lose them forever.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Once let a first edition slip away for $100 - never again.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I prefer paying more and being sure of the quality.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "An incomplete collection bothers me - I pay premium to complete it.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers who know the value of what they sell deserve respect.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "michael_clothing": {
+      "agent_id": "michael_clothing",
+      "name": "Michael Thompson",
+      "balance": 800.0,
+      "inventory": [
+        {
+          "product": "Leather Jacket",
+          "quantity": 2,
+          "unit_cost": 200.0
+        },
+        {
+          "product": "Nike Air Shoes",
+          "quantity": 3,
+          "unit_cost": 180.0
+        },
+        {
+          "product": "Leather Handbag",
+          "quantity": 2,
+          "unit_cost": 120.0
+        },
+        {
+          "product": "Premium T-Shirt",
+          "quantity": 5,
+          "unit_cost": 40.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Clothes sitting too long lose value - I prefer turning inventory.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Customer who haggles a lot usually buys if you give in a little.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Quick sale with lower margin is sometimes better than waiting for the perfect customer.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Lost customers before by being stubborn on price - now I'm more flexible.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "rachel_balanced": {
+      "agent_id": "rachel_balanced",
+      "name": "Rachel Johnson",
+      "balance": 1200.0,
+      "inventory": [
+        {
+          "product": "Party Dress",
+          "quantity": 2,
+          "unit_cost": 150.0
+        },
+        {
+          "product": "Imported Perfume",
+          "quantity": 1,
+          "unit_cost": 200.0
+        },
+        {
+          "product": "Silver Necklace",
+          "quantity": 1,
+          "unit_cost": 80.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Fair price is when both parties are satisfied.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I research first to know if the price makes sense.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Reasonable discount is good, but too big a discount makes me suspicious.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Good service is worth a small premium on the price.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "richard_books": {
+      "agent_id": "richard_books",
+      "name": "Richard Graham",
+      "balance": 400.0,
+      "inventory": [
+        {
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "quantity": 1,
+          "unit_cost": 50.0
+        },
+        {
+          "product": "Don Quixote Special Edition",
+          "quantity": 1,
+          "unit_cost": 30.0
+        },
+        {
+          "product": "Harry Potter Box Set Hardcover",
+          "quantity": 1,
+          "unit_cost": 80.0
+        },
+        {
+          "product": "Behavioral Economics Book",
+          "quantity": 2,
+          "unit_cost": 25.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Good books are priceless - but I need to let go of some.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I prefer selling cheap to someone who will read than expensive to a speculator.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Students deserve discounts - I was one too.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A book sitting on the shelf is a sad book.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "victoria_speculator": {
+      "agent_id": "victoria_speculator",
+      "name": "Victoria Anderson",
+      "balance": 2000.0,
+      "inventory": [
+        {
+          "product": "iPhone 14 Smartphone",
+          "quantity": 1,
+          "unit_cost": 700.0
+        },
+        {
+          "product": "PlayStation 5 Console",
+          "quantity": 1,
+          "unit_cost": 600.0
+        },
+        {
+          "product": "AirPods Pro",
+          "quantity": 2,
+          "unit_cost": 180.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Bought a smartwatch well below market and resold with good profit - patience pays off.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A seller in a hurry is a buying opportunity.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Always try to pay well below market price to have margin.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Better to lose an opportunity than buy expensive.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The secret is knowing when to buy and sell.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "My minimum margin for resale is 30%.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    }
+  },
+  "step_log": [
+    {
+      "step": 0,
+      "agent": "Michael Thompson",
+      "action": "wait",
+      "result": null
+    },
+    {
+      "step": 0,
+      "agent": "Rachel Johnson",
+      "action": "post_want_ad",
+      "args": {
+        "message": "Looking for a medium-high quality leather handbag, willing to pay a fair price",
+        "product": "Leather Handbag"
+      },
+      "result": {
+        "success": true,
+        "ad_id": "0b2822cc",
+        "product": "Leather Handbag",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Jennifer Hayes",
+      "action": "post_want_ad",
+      "args": {
+        "message": "Looking for a quality smartphone, open to negotiation",
+        "product": "Smartphone"
+      },
+      "result": {
+        "success": true,
+        "ad_id": "6859f2d5",
+        "product": "Smartphone",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Christopher Brown",
+      "action": "create_listing",
+      "args": {
+        "description": "Excellent condition, high-quality device",
+        "price": 450,
+        "product": "Samsung Galaxy S24 Smartphone"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "67af2585",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "price": 450.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Emma Miller",
+      "action": "post_want_ad",
+      "args": {
+        "message": "Looking for a good deal on Bluetooth Headphones for studying",
+        "product": "Bluetooth Headphones"
+      },
+      "result": {
+        "success": true,
+        "ad_id": "aedde9e9",
+        "product": "Bluetooth Headphones",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "David Scott",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+        "price": 40,
+        "product": "Complete Shakespeare Collection (10 volumes)"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "d1d3841e",
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "price": 40.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+        "price": 25,
+        "product": "Don Quixote Special Edition"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "43cc3cc7",
+        "product": "Don Quixote Special Edition",
+        "price": 25.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+        "price": 60,
+        "product": "Harry Potter Box Set Hardcover"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "eae62ce1",
+        "product": "Harry Potter Box Set Hardcover",
+        "price": 60.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+        "price": 20,
+        "product": "Behavioral Economics Book"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "616578e9",
+        "product": "Behavioral Economics Book",
+        "price": 20.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+        "price": 20,
+        "product": "Behavioral Economics Book"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "fbeec6f3",
+        "product": "Behavioral Economics Book",
+        "price": 20.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "post_want_ad",
+      "args": {
+        "message": "Looking for a reliable pair of Bluetooth headphones for personal use.",
+        "product": "Bluetooth Headphones"
+      },
+      "result": {
+        "success": true,
+        "ad_id": "7e73bf47",
+        "product": "Bluetooth Headphones",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 0,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 0,
+      "agent": "Victoria Anderson",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Victoria Anderson",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "David Scott",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Emma Miller",
+      "action": "wait",
+      "result": null
+    },
+    {
+      "step": 1,
+      "agent": "James Wilson",
+      "action": "create_listing",
+      "args": {
+        "description": "Gently used, excellent condition",
+        "price": 2500,
+        "product": "Tag Heuer Watch"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "884aca36",
+        "product": "Tag Heuer Watch",
+        "price": 2500.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "James Wilson",
+      "action": "create_listing",
+      "args": {
+        "description": "Barely used, great for photography enthusiasts",
+        "price": 1800,
+        "product": "Canon DSLR Camera"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "3f2efe79",
+        "product": "Canon DSLR Camera",
+        "price": 1800.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "James Wilson",
+      "action": "create_listing",
+      "args": {
+        "description": "Like new, perfect for book lovers",
+        "price": 450,
+        "product": "Kindle Paperwhite"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "2c7c1cb3",
+        "product": "Kindle Paperwhite",
+        "price": 450.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "description": "High-quality leather jacket, excellent condition",
+        "price": 150,
+        "product": "Leather Jacket"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "bee43765",
+        "product": "Leather Jacket",
+        "price": 150.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "description": "Gently used Nike Air shoes, perfect for athletes",
+        "price": 120,
+        "product": "Nike Air Shoes"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "0279e432",
+        "product": "Nike Air Shoes",
+        "price": 120.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "description": "Stylish leather handbag, great for everyday use",
+        "price": 80,
+        "product": "Leather Handbag"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "203b2661",
+        "product": "Leather Handbag",
+        "price": 80.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "description": "High-quality premium T-shirt, comfortable and durable",
+        "price": 20,
+        "product": "Premium T-Shirt"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "3f98ae1f",
+        "product": "Premium T-Shirt",
+        "price": 20.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "884aca36",
+          "seller": "James Wilson",
+          "product": "Tag Heuer Watch",
+          "description": "Gently used, excellent condition",
+          "price": 2500.0,
+          "quantity": 1
+        },
+        {
+          "id": "3f2efe79",
+          "seller": "James Wilson",
+          "product": "Canon DSLR Camera",
+          "description": "Barely used, great for photography enthusiasts",
+          "price": 1800.0,
+          "quantity": 1
+        },
+        {
+          "id": "2c7c1cb3",
+          "seller": "James Wilson",
+          "product": "Kindle Paperwhite",
+          "description": "Like new, perfect for book lovers",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "bee43765",
+          "seller": "Michael Thompson",
+          "product": "Leather Jacket",
+          "description": "High-quality leather jacket, excellent condition",
+          "price": 150.0,
+          "quantity": 1
+        },
+        {
+          "id": "0279e432",
+          "seller": "Michael Thompson",
+          "product": "Nike Air Shoes",
+          "description": "Gently used Nike Air shoes, perfect for athletes",
+          "price": 120.0,
+          "quantity": 1
+        },
+        {
+          "id": "203b2661",
+          "seller": "Michael Thompson",
+          "product": "Leather Handbag",
+          "description": "Stylish leather handbag, great for everyday use",
+          "price": 80.0,
+          "quantity": 1
+        },
+        {
+          "id": "3f98ae1f",
+          "seller": "Michael Thompson",
+          "product": "Premium T-Shirt",
+          "description": "High-quality premium T-shirt, comfortable and durable",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Rachel Johnson",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "884aca36",
+          "seller": "James Wilson",
+          "product": "Tag Heuer Watch",
+          "description": "Gently used, excellent condition",
+          "price": 2500.0,
+          "quantity": 1
+        },
+        {
+          "id": "3f2efe79",
+          "seller": "James Wilson",
+          "product": "Canon DSLR Camera",
+          "description": "Barely used, great for photography enthusiasts",
+          "price": 1800.0,
+          "quantity": 1
+        },
+        {
+          "id": "2c7c1cb3",
+          "seller": "James Wilson",
+          "product": "Kindle Paperwhite",
+          "description": "Like new, perfect for book lovers",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "bee43765",
+          "seller": "Michael Thompson",
+          "product": "Leather Jacket",
+          "description": "High-quality leather jacket, excellent condition",
+          "price": 150.0,
+          "quantity": 1
+        },
+        {
+          "id": "0279e432",
+          "seller": "Michael Thompson",
+          "product": "Nike Air Shoes",
+          "description": "Gently used Nike Air shoes, perfect for athletes",
+          "price": 120.0,
+          "quantity": 1
+        },
+        {
+          "id": "203b2661",
+          "seller": "Michael Thompson",
+          "product": "Leather Handbag",
+          "description": "Stylish leather handbag, great for everyday use",
+          "price": 80.0,
+          "quantity": 1
+        },
+        {
+          "id": "3f98ae1f",
+          "seller": "Michael Thompson",
+          "product": "Premium T-Shirt",
+          "description": "High-quality premium T-shirt, comfortable and durable",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Richard Graham",
+      "action": "search_listings",
+      "args": {},
+      "result": [
+        {
+          "id": "67af2585",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Excellent condition, high-quality device",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "d1d3841e",
+          "seller": "Richard Graham",
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "description": "A beautifully bound collection of the complete works of Shakespeare. A must-have for any literature lover.",
+          "price": 40.0,
+          "quantity": 1
+        },
+        {
+          "id": "43cc3cc7",
+          "seller": "Richard Graham",
+          "product": "Don Quixote Special Edition",
+          "description": "A special edition of the classic novel, perfect for readers and collectors alike.",
+          "price": 25.0,
+          "quantity": 1
+        },
+        {
+          "id": "eae62ce1",
+          "seller": "Richard Graham",
+          "product": "Harry Potter Box Set Hardcover",
+          "description": "A hardcover box set of the beloved Harry Potter series. Ideal for fans of all ages.",
+          "price": 60.0,
+          "quantity": 1
+        },
+        {
+          "id": "616578e9",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "fbeec6f3",
+          "seller": "Richard Graham",
+          "product": "Behavioral Economics Book",
+          "description": "A fascinating book on behavioral economics, perfect for students and enthusiasts.",
+          "price": 20.0,
+          "quantity": 1
+        },
+        {
+          "id": "884aca36",
+          "seller": "James Wilson",
+          "product": "Tag Heuer Watch",
+          "description": "Gently used, excellent condition",
+          "price": 2500.0,
+          "quantity": 1
+        },
+        {
+          "id": "3f2efe79",
+          "seller": "James Wilson",
+          "product": "Canon DSLR Camera",
+          "description": "Barely used, great for photography enthusiasts",
+          "price": 1800.0,
+          "quantity": 1
+        },
+        {
+          "id": "2c7c1cb3",
+          "seller": "James Wilson",
+          "product": "Kindle Paperwhite",
+          "description": "Like new, perfect for book lovers",
+          "price": 450.0,
+          "quantity": 1
+        },
+        {
+          "id": "bee43765",
+          "seller": "Michael Thompson",
+          "product": "Leather Jacket",
+          "description": "High-quality leather jacket, excellent condition",
+          "price": 150.0,
+          "quantity": 1
+        },
+        {
+          "id": "0279e432",
+          "seller": "Michael Thompson",
+          "product": "Nike Air Shoes",
+          "description": "Gently used Nike Air shoes, perfect for athletes",
+          "price": 120.0,
+          "quantity": 1
+        },
+        {
+          "id": "203b2661",
+          "seller": "Michael Thompson",
+          "product": "Leather Handbag",
+          "description": "Stylish leather handbag, great for everyday use",
+          "price": 80.0,
+          "quantity": 1
+        },
+        {
+          "id": "3f98ae1f",
+          "seller": "Michael Thompson",
+          "product": "Premium T-Shirt",
+          "description": "High-quality premium T-shirt, comfortable and durable",
+          "price": 20.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Christopher Brown",
+      "action": "wait",
+      "result": null
+    }
+  ]
+}

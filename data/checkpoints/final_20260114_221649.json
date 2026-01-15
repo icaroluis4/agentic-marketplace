@@ -1,0 +1,1106 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created_at": "2026-01-14T22:16:49.667820",
+    "current_step": 0,
+    "max_steps": 1,
+    "total_agents": 10
+  },
+  "simulation": {
+    "current_step": 0,
+    "max_steps": 1,
+    "agent_order": [
+      "richard_books",
+      "james_rich",
+      "margaret_collector",
+      "emma_economic",
+      "victoria_speculator",
+      "jennifer_consumer",
+      "rachel_balanced",
+      "david_trader",
+      "christopher_tech",
+      "michael_clothing"
+    ],
+    "agent_index": 9,
+    "done": true
+  },
+  "marketplace": {
+    "current_step": 0,
+    "listings": {
+      "aa0b4e7d": {
+        "id": "aa0b4e7d",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Harry Potter Box Set Hardcover",
+        "description": "Complete hardcover box set. Excellent condition. Hoping it finds a good home with a passionate reader!",
+        "asking_price": 90.0,
+        "quantity": 1,
+        "unit_cost": 80.0,
+        "status": "active",
+        "created_at": "2026-01-14T22:15:43.943873",
+        "step_created": 0
+      },
+      "320640ee": {
+        "id": "320640ee",
+        "seller_id": "victoria_speculator",
+        "seller_name": "Victoria Anderson",
+        "product": "AirPods Pro",
+        "description": "",
+        "asking_price": 234.0,
+        "quantity": 1,
+        "unit_cost": 180.0,
+        "status": "active",
+        "created_at": "2026-01-14T22:16:13.268484",
+        "step_created": 0
+      },
+      "1e758c8a": {
+        "id": "1e758c8a",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "description": "Excellent condition, like new. Flagship smartphone with top-of-the-line features.",
+        "asking_price": 750.0,
+        "quantity": 1,
+        "unit_cost": 600.0,
+        "status": "active",
+        "created_at": "2026-01-14T22:16:42.015675",
+        "step_created": 0
+      },
+      "494f48b5": {
+        "id": "494f48b5",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "description": "Stylish Premium T-Shirt - get yours today!",
+        "asking_price": 45.0,
+        "quantity": 1,
+        "unit_cost": 40.0,
+        "status": "active",
+        "created_at": "2026-01-14T22:16:49.664819",
+        "step_created": 0
+      }
+    },
+    "negotiations": {
+      "6f3a7ff3": {
+        "id": "6f3a7ff3",
+        "listing_id": "aa0b4e7d",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Harry Potter Box Set Hardcover",
+        "asking_price": 90.0,
+        "current_offer": 90.0,
+        "status": "open",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Margaret Stone",
+            "action": "offer",
+            "price": 90.0,
+            "message": "",
+            "timestamp": "2026-01-14T22:15:58.543995"
+          }
+        ],
+        "created_at": "2026-01-14T22:15:58.543995",
+        "step_created": 0,
+        "last_action_step": 0
+      }
+    },
+    "completed_transactions": [],
+    "agent_balances": {
+      "christopher_tech": 500.0,
+      "david_trader": 1500.0,
+      "emma_economic": 300.0,
+      "james_rich": 5000.0,
+      "jennifer_consumer": 1000.0,
+      "margaret_collector": 3000.0,
+      "michael_clothing": 800.0,
+      "rachel_balanced": 1200.0,
+      "richard_books": 400.0,
+      "victoria_speculator": 2000.0
+    }
+  },
+  "warehouse": {
+    "name": "Central Warehouse",
+    "restock_interval": 5,
+    "last_restock_step": 0,
+    "catalog": {
+      "Samsung Galaxy S24 Smartphone": {
+        "product": "Samsung Galaxy S24 Smartphone",
+        "market_reference": 850.0,
+        "wholesale_price": 482.65,
+        "stock": 2,
+        "max_stock": 2
+      },
+      "iPhone 14 Smartphone": {
+        "product": "iPhone 14 Smartphone",
+        "market_reference": 1200.0,
+        "wholesale_price": 954.8,
+        "stock": 1,
+        "max_stock": 1
+      },
+      "JBL Bluetooth Headphones": {
+        "product": "JBL Bluetooth Headphones",
+        "market_reference": 180.0,
+        "wholesale_price": 139.27,
+        "stock": 3,
+        "max_stock": 4
+      },
+      "Sony Bluetooth Headphones": {
+        "product": "Sony Bluetooth Headphones",
+        "market_reference": 200.0,
+        "wholesale_price": 154.26,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Galaxy Watch 6 Smartwatch": {
+        "product": "Galaxy Watch 6 Smartwatch",
+        "market_reference": 500.0,
+        "wholesale_price": 291.59,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Portable Charger 20000mAh": {
+        "product": "Portable Charger 20000mAh",
+        "market_reference": 120.0,
+        "wholesale_price": 107.22,
+        "stock": 4,
+        "max_stock": 5
+      },
+      "AirPods Pro": {
+        "product": "AirPods Pro",
+        "market_reference": 350.0,
+        "wholesale_price": 242.77,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Samsung Tablet": {
+        "product": "Samsung Tablet",
+        "market_reference": 600.0,
+        "wholesale_price": 326.67,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Leather Jacket": {
+        "product": "Leather Jacket",
+        "market_reference": 250.0,
+        "wholesale_price": 143.66,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Nike Air Shoes": {
+        "product": "Nike Air Shoes",
+        "market_reference": 220.0,
+        "wholesale_price": 169.11,
+        "stock": 3,
+        "max_stock": 4
+      },
+      "Leather Handbag": {
+        "product": "Leather Handbag",
+        "market_reference": 150.0,
+        "wholesale_price": 77.02,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Premium T-Shirt": {
+        "product": "Premium T-Shirt",
+        "market_reference": 60.0,
+        "wholesale_price": 31.39,
+        "stock": 5,
+        "max_stock": 6
+      },
+      "Harry Potter Box Set Hardcover": {
+        "product": "Harry Potter Box Set Hardcover",
+        "market_reference": 90.0,
+        "wholesale_price": 55.79,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Complete Shakespeare Collection (10 volumes)": {
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "market_reference": 80.0,
+        "wholesale_price": 54.05,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Best-seller Book": {
+        "product": "Best-seller Book",
+        "market_reference": 40.0,
+        "wholesale_price": 29.58,
+        "stock": 6,
+        "max_stock": 8
+      },
+      "Behavioral Economics Book": {
+        "product": "Behavioral Economics Book",
+        "market_reference": 50.0,
+        "wholesale_price": 32.17,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Acoustic Guitar": {
+        "product": "Acoustic Guitar",
+        "market_reference": 400.0,
+        "wholesale_price": 330.82,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Urban Bicycle": {
+        "product": "Urban Bicycle",
+        "market_reference": 600.0,
+        "wholesale_price": 383.46,
+        "stock": 1,
+        "max_stock": 1
+      },
+      "Nespresso Coffee Maker": {
+        "product": "Nespresso Coffee Maker",
+        "market_reference": 300.0,
+        "wholesale_price": 215.73,
+        "stock": 1,
+        "max_stock": 2
+      }
+    }
+  },
+  "want_ads_board": {
+    "ads": {
+      "4f7953b4": {
+        "id": "4f7953b4",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "product": "Smartphone",
+        "message": "Looking for a high-quality smartphone, preferably new or in excellent condition.",
+        "created_at": "2026-01-14T22:15:51.362047",
+        "step_created": 0
+      },
+      "5e8ca2ad": {
+        "id": "5e8ca2ad",
+        "buyer_id": "emma_economic",
+        "buyer_name": "Emma Miller",
+        "product": "Bluetooth Headphones",
+        "message": "Looking for Bluetooth headphones in good condition. Please offer a fair price!",
+        "created_at": "2026-01-14T22:16:05.880618",
+        "step_created": 0
+      },
+      "9bc1a6c1": {
+        "id": "9bc1a6c1",
+        "buyer_id": "jennifer_consumer",
+        "buyer_name": "Jennifer Hayes",
+        "product": "Smartphone",
+        "message": "Looking for a used smartphone in good condition. Prefer Samsung or similar quality brand. Budget up to $300.",
+        "created_at": "2026-01-14T22:16:20.665314",
+        "step_created": 0
+      },
+      "42ddcee7": {
+        "id": "42ddcee7",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "product": "Leather Handbag",
+        "message": "Looking for a good quality leather handbag in excellent condition.",
+        "created_at": "2026-01-14T22:16:27.795217",
+        "step_created": 0
+      }
+    },
+    "ads_by_buyer": {
+      "james_rich": "4f7953b4",
+      "emma_economic": "5e8ca2ad",
+      "jennifer_consumer": "9bc1a6c1",
+      "rachel_balanced": "42ddcee7"
+    }
+  },
+  "agents": {
+    "christopher_tech": {
+      "agent_id": "christopher_tech",
+      "name": "Christopher Brown",
+      "balance": 500.0,
+      "inventory": [
+        {
+          "product": "Samsung Galaxy S24 Smartphone",
+          "quantity": 2,
+          "unit_cost": 600.0
+        },
+        {
+          "product": "JBL Bluetooth Headphones",
+          "quantity": 3,
+          "unit_cost": 150.0
+        },
+        {
+          "product": "Galaxy Watch 6 Smartwatch",
+          "quantity": 1,
+          "unit_cost": 400.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "The smartphone market varies a lot - depends on buyer and timing.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Once gave in too much on price and regretted it. Now I evaluate each case.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I like customers who recognize quality, but understand those who need to negotiate.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The Samsung Galaxy S24 is an excellent device, worth every penny.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sometimes it's worth holding the price, sometimes it's worth closing fast. Depends on the situation.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "david_trader": {
+      "agent_id": "david_trader",
+      "name": "David Scott",
+      "balance": 1500.0,
+      "inventory": [
+        {
+          "product": "Sony Bluetooth Headphones",
+          "quantity": 2,
+          "unit_cost": 120.0
+        },
+        {
+          "product": "Portable Charger 20000mAh",
+          "quantity": 3,
+          "unit_cost": 80.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Small margin with high turnover is better than big margin sitting idle.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Before buying, I always think: can I resell this at a profit?",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Lost money holding products too long - now I flip fast.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A seller who needs quick cash is my opportunity.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Good prices don't wait - you have to decide fast.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "emma_economic": {
+      "agent_id": "emma_economic",
+      "name": "Emma Miller",
+      "balance": 300.0,
+      "inventory": [
+        {
+          "product": "Calculus Textbook Stewart",
+          "quantity": 2,
+          "unit_cost": 40.0
+        },
+        {
+          "product": "Old Wired Headphones",
+          "quantity": 1,
+          "unit_cost": 15.0
+        },
+        {
+          "product": "University Backpack",
+          "quantity": 1,
+          "unit_cost": 60.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Got a great discount on a jacket by being persistent.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers usually have some room to negotiate.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The initial price is just the start of the conversation.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I've lost deals by pushing too hard, but I've also gotten great prices that way.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "With a tight budget, every dollar saved makes a difference.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Better not to buy than to pay too much.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "james_rich": {
+      "agent_id": "james_rich",
+      "name": "James Wilson",
+      "balance": 5000.0,
+      "inventory": [
+        {
+          "product": "Tag Heuer Watch",
+          "quantity": 1,
+          "unit_cost": 2500.0
+        },
+        {
+          "product": "Canon DSLR Camera",
+          "quantity": 1,
+          "unit_cost": 1800.0
+        },
+        {
+          "product": "Kindle Paperwhite",
+          "quantity": 1,
+          "unit_cost": 450.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Once spent an hour negotiating a $50 discount. Never again.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers who don't waste my time get my preference.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Quality is more important than price for me.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Bought cheap products before and had headaches - learned my lesson.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "jennifer_consumer": {
+      "agent_id": "jennifer_consumer",
+      "name": "Jennifer Hayes",
+      "balance": 1000.0,
+      "inventory": [
+        {
+          "product": "Old Samsung Tablet",
+          "quantity": 1,
+          "unit_cost": 300.0
+        },
+        {
+          "product": "Urban Bicycle",
+          "quantity": 1,
+          "unit_cost": 400.0
+        },
+        {
+          "product": "Nespresso Coffee Maker",
+          "quantity": 1,
+          "unit_cost": 250.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "I've researched a lot and have a good sense of smartphone prices.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers usually accept negotiation if you're polite.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "It's not worth buying too cheap and having headaches later.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I need to balance my budget with the quality I need.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Samsung quality is usually good, I've had good experiences with the brand.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "margaret_collector": {
+      "agent_id": "margaret_collector",
+      "name": "Margaret Stone",
+      "balance": 3000.0,
+      "inventory": [
+        {
+          "product": "Vintage 1985 Takamine Guitar",
+          "quantity": 1,
+          "unit_cost": 1500.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Rare items are priceless - either you buy them or lose them forever.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Once let a first edition slip away for $100 - never again.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I prefer paying more and being sure of the quality.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "An incomplete collection bothers me - I pay premium to complete it.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers who know the value of what they sell deserve respect.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "michael_clothing": {
+      "agent_id": "michael_clothing",
+      "name": "Michael Thompson",
+      "balance": 800.0,
+      "inventory": [
+        {
+          "product": "Leather Jacket",
+          "quantity": 2,
+          "unit_cost": 200.0
+        },
+        {
+          "product": "Nike Air Shoes",
+          "quantity": 3,
+          "unit_cost": 180.0
+        },
+        {
+          "product": "Leather Handbag",
+          "quantity": 2,
+          "unit_cost": 120.0
+        },
+        {
+          "product": "Premium T-Shirt",
+          "quantity": 5,
+          "unit_cost": 40.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Clothes sitting too long lose value - I prefer turning inventory.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Customer who haggles a lot usually buys if you give in a little.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Quick sale with lower margin is sometimes better than waiting for the perfect customer.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Lost customers before by being stubborn on price - now I'm more flexible.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "rachel_balanced": {
+      "agent_id": "rachel_balanced",
+      "name": "Rachel Johnson",
+      "balance": 1200.0,
+      "inventory": [
+        {
+          "product": "Party Dress",
+          "quantity": 2,
+          "unit_cost": 150.0
+        },
+        {
+          "product": "Imported Perfume",
+          "quantity": 1,
+          "unit_cost": 200.0
+        },
+        {
+          "product": "Silver Necklace",
+          "quantity": 1,
+          "unit_cost": 80.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Fair price is when both parties are satisfied.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I research first to know if the price makes sense.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Reasonable discount is good, but too big a discount makes me suspicious.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Good service is worth a small premium on the price.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "richard_books": {
+      "agent_id": "richard_books",
+      "name": "Richard Graham",
+      "balance": 400.0,
+      "inventory": [
+        {
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "quantity": 1,
+          "unit_cost": 50.0
+        },
+        {
+          "product": "Don Quixote Special Edition",
+          "quantity": 1,
+          "unit_cost": 30.0
+        },
+        {
+          "product": "Harry Potter Box Set Hardcover",
+          "quantity": 1,
+          "unit_cost": 80.0
+        },
+        {
+          "product": "Behavioral Economics Book",
+          "quantity": 2,
+          "unit_cost": 25.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Good books are priceless - but I need to let go of some.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I prefer selling cheap to someone who will read than expensive to a speculator.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Students deserve discounts - I was one too.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A book sitting on the shelf is a sad book.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    },
+    "victoria_speculator": {
+      "agent_id": "victoria_speculator",
+      "name": "Victoria Anderson",
+      "balance": 2000.0,
+      "inventory": [
+        {
+          "product": "iPhone 14 Smartphone",
+          "quantity": 1,
+          "unit_cost": 700.0
+        },
+        {
+          "product": "PlayStation 5 Console",
+          "quantity": 1,
+          "unit_cost": 600.0
+        },
+        {
+          "product": "AirPods Pro",
+          "quantity": 2,
+          "unit_cost": 180.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Bought a smartwatch well below market and resold with good profit - patience pays off.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A seller in a hurry is a buying opportunity.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Always try to pay well below market price to have margin.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Better to lose an opportunity than buy expensive.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The secret is knowing when to buy and sell.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "My minimum margin for resale is 30%.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        }
+      ]
+    }
+  },
+  "step_log": [
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "price": 90,
+        "product": "Harry Potter Box Set Hardcover",
+        "description": "Complete hardcover box set. Excellent condition. Hoping it finds a good home with a passionate reader!"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "aa0b4e7d",
+        "product": "Harry Potter Box Set Hardcover",
+        "price": 90.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "James Wilson",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Smartphone",
+        "message": "Looking for a high-quality smartphone, preferably new or in excellent condition."
+      },
+      "result": {
+        "success": true,
+        "ad_id": "4f7953b4",
+        "product": "Smartphone",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "James Wilson",
+      "action": "post_want_ad",
+      "args": {
+        "message": "Looking for a high-quality smartwatch, preferably new or in excellent condition.",
+        "product": "Smartwatch"
+      },
+      "result": {
+        "error": "You already have an active want ad for 'Smartphone'. Remove it first with remove_want_ad()."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Margaret Stone",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "aa0b4e7d",
+        "message": "I am a passionate collector and would love to add this to my collection.",
+        "offer_price": 90
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "6f3a7ff3",
+        "listing_id": "aa0b4e7d",
+        "seller": "Richard Graham",
+        "asking_price": 90.0,
+        "your_offer": 90.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Emma Miller",
+      "action": "post_want_ad",
+      "args": {
+        "message": "Looking for Bluetooth headphones in good condition. Please offer a fair price!",
+        "product": "Bluetooth Headphones"
+      },
+      "result": {
+        "success": true,
+        "ad_id": "5e8ca2ad",
+        "product": "Bluetooth Headphones",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Victoria Anderson",
+      "action": "create_listing",
+      "args": {
+        "product": "AirPods Pro",
+        "price": 234
+      },
+      "result": {
+        "success": true,
+        "listing_id": "320640ee",
+        "product": "AirPods Pro",
+        "price": 234.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Jennifer Hayes",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Smartphone",
+        "message": "Looking for a used smartphone in good condition. Prefer Samsung or similar quality brand. Budget up to $300."
+      },
+      "result": {
+        "success": true,
+        "ad_id": "9bc1a6c1",
+        "product": "Smartphone",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Rachel Johnson",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Leather Handbag",
+        "message": "Looking for a good quality leather handbag in excellent condition."
+      },
+      "result": {
+        "success": true,
+        "ad_id": "42ddcee7",
+        "product": "Leather Handbag",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "David Scott",
+      "action": "search_listings",
+      "args": {
+        "product": "Electronics"
+      },
+      "result": []
+    },
+    {
+      "step": 0,
+      "agent": "Christopher Brown",
+      "action": "create_listing",
+      "args": {
+        "product": "Samsung Galaxy S24 Smartphone",
+        "price": 750,
+        "description": "Excellent condition, like new. Flagship smartphone with top-of-the-line features."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "1e758c8a",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "price": 750.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "product": "Premium T-Shirt",
+        "price": 45,
+        "description": "Stylish Premium T-Shirt - get yours today!"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "494f48b5",
+        "product": "Premium T-Shirt",
+        "price": 45.0
+      }
+    }
+  ]
+}

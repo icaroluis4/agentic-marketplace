@@ -1,0 +1,7 @@
+# Data directory for marketplace simulation
+# This folder contains:
+# - chromadb/     : Vector store for agent memories
+# - ledger.jsonl  : Transaction ledger
+# - checkpoints.db: LangGraph checkpoints
+
+# Note: This directory should be git-ignored except for this README

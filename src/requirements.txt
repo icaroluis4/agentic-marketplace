@@ -1,0 +1,34 @@
+# =============================================================================
+# Multi-Agent Marketplace Simulation - Requirements
+# =============================================================================
+# Versions pinned from PyPI on 2026-01-08 for reproducibility
+
+# Core - LangChain & LangGraph
+langgraph==1.0.5
+langgraph-checkpoint-sqlite==3.0.1  # SQLite checkpointer for persistence
+langchain==1.2.3
+langchain-google-genai==4.1.3       # Gemini integration
+langchain-groq>=0.2.0               # Groq integration (prioritized)
+langsmith==0.6.2                    # Observability & tracing
+
+# Memory - Vector Store
+chromadb==1.4.0
+
+# Data Validation
+pydantic>=2.0.0,<3.0.0
+pydantic-settings>=2.0.0,<3.0.0
+
+# Configuration
+pyyaml>=6.0,<7.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Utilities
+rich>=13.0.0,<15.0.0                # Pretty logging/console output
+
+# Visualization & Analysis
+matplotlib>=3.8.0,<4.0.0
+pandas>=2.0.0,<3.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0
+pytest-asyncio>=0.23.0,<1.0.0

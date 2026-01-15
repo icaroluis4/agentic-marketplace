@@ -1,0 +1,5114 @@
+{
+  "meta": {
+    "version": "1.0",
+    "created_at": "2026-01-14T23:26:23.944519",
+    "current_step": 10,
+    "max_steps": 20,
+    "total_agents": 10
+  },
+  "simulation": {
+    "current_step": 10,
+    "max_steps": 20,
+    "agent_order": [
+      "jennifer_consumer",
+      "michael_clothing",
+      "victoria_speculator",
+      "rachel_balanced",
+      "christopher_tech",
+      "david_trader",
+      "margaret_collector",
+      "richard_books",
+      "james_rich",
+      "emma_economic"
+    ],
+    "agent_index": 9,
+    "done": false
+  },
+  "marketplace": {
+    "current_step": 0,
+    "listings": {
+      "51f8bb21": {
+        "id": "51f8bb21",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "description": "Pristine condition, barely used. Flagship performance.",
+        "asking_price": 750.0,
+        "quantity": 1,
+        "unit_cost": 600.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:13:52.616714",
+        "step_created": 0
+      },
+      "b9ce104a": {
+        "id": "b9ce104a",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt, get it while it lasts!",
+        "asking_price": 35.0,
+        "quantity": 1,
+        "unit_cost": 40.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:14:00.161433",
+        "step_created": 0
+      },
+      "94b63b25": {
+        "id": "94b63b25",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Leather Handbag",
+        "description": "Stylish leather handbag, perfect for any occasion!",
+        "asking_price": 110.0,
+        "quantity": 1,
+        "unit_cost": 120.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:14:00.166434",
+        "step_created": 0
+      },
+      "10e85539": {
+        "id": "10e85539",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Nike Air Shoes",
+        "description": "Comfortable and stylish Nike Air shoes, a must-have!",
+        "asking_price": 170.0,
+        "quantity": 1,
+        "unit_cost": 180.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:14:00.171416",
+        "step_created": 0
+      },
+      "1bfd6e45": {
+        "id": "1bfd6e45",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "description": "Complete collection of Shakespeare plays and sonnets. A wonderful addition to any library, especially for students of literature.",
+        "asking_price": 60.0,
+        "quantity": 1,
+        "unit_cost": 50.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:14:36.117516",
+        "step_created": 0
+      },
+      "65797fc9": {
+        "id": "65797fc9",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "description": "Pristine condition, barely used. Flagship performance.",
+        "asking_price": 499.0,
+        "quantity": 1,
+        "unit_cost": 600.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:14:57.899808",
+        "step_created": 0
+      },
+      "7532ee40": {
+        "id": "7532ee40",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt, get it while it lasts!",
+        "asking_price": 30.0,
+        "quantity": 1,
+        "unit_cost": 40.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:16:03.459149",
+        "step_created": 0
+      },
+      "c109f49c": {
+        "id": "c109f49c",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Behavioral Economics Book",
+        "description": "A fascinating read for anyone interested in the psychology of decision making. Perfect for students!",
+        "asking_price": 20.0,
+        "quantity": 1,
+        "unit_cost": 25.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:16:55.851073",
+        "step_created": 0
+      },
+      "217a5779": {
+        "id": "217a5779",
+        "seller_id": "david_trader",
+        "seller_name": "David Scott",
+        "product": "Portable Charger 20000mAh",
+        "description": "Like new, fast charging.",
+        "asking_price": 100.0,
+        "quantity": 1,
+        "unit_cost": 80.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:17:18.215120",
+        "step_created": 0
+      },
+      "7ddd5f67": {
+        "id": "7ddd5f67",
+        "seller_id": "david_trader",
+        "seller_name": "David Scott",
+        "product": "Portable Charger 20000mAh",
+        "description": "Like new, fast charging.",
+        "asking_price": 95.0,
+        "quantity": 1,
+        "unit_cost": 80.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:19:00.457236",
+        "step_created": 0
+      },
+      "02169f4d": {
+        "id": "02169f4d",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Galaxy Watch 6 Smartwatch",
+        "description": "Like new condition.",
+        "asking_price": 600.0,
+        "quantity": 1,
+        "unit_cost": 400.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:19:07.555458",
+        "step_created": 0
+      },
+      "370b1ea2": {
+        "id": "370b1ea2",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Don Quixote Special Edition",
+        "description": "A beautiful edition for the discerning reader. I hope it finds a good home.",
+        "asking_price": 40.0,
+        "quantity": 1,
+        "unit_cost": 30.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:19:43.182046",
+        "step_created": 0
+      },
+      "8f28d07f": {
+        "id": "8f28d07f",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Harry Potter Box Set Hardcover",
+        "description": "A complete set in excellent condition. Hoping to pass on the magic to a new generation.",
+        "asking_price": 90.0,
+        "quantity": 1,
+        "unit_cost": 80.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:19:43.187045",
+        "step_created": 0
+      },
+      "873c97c9": {
+        "id": "873c97c9",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt, get it while it lasts! Reduced price for quick sale!",
+        "asking_price": 30.0,
+        "quantity": 1,
+        "unit_cost": 40.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:20:04.617811",
+        "step_created": 0
+      },
+      "4ad60374": {
+        "id": "4ad60374",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "description": "High-quality JBL Bluetooth Headphones for audiophiles. Excellent sound and comfort.",
+        "asking_price": 220.0,
+        "quantity": 1,
+        "unit_cost": 150.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:20:27.402174",
+        "step_created": 0
+      },
+      "63bbe6c4": {
+        "id": "63bbe6c4",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt, get it while it lasts! Even lower price for a super quick sale!",
+        "asking_price": 25.0,
+        "quantity": 1,
+        "unit_cost": 40.0,
+        "status": "sold",
+        "created_at": "2026-01-14T23:21:19.306398",
+        "step_created": 0
+      },
+      "9c84e91c": {
+        "id": "9c84e91c",
+        "seller_id": "victoria_speculator",
+        "seller_name": "Victoria Anderson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt.",
+        "asking_price": 32.0,
+        "quantity": 1,
+        "unit_cost": 25.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:21:55.537083",
+        "step_created": 0
+      },
+      "c3bf636e": {
+        "id": "c3bf636e",
+        "seller_id": "david_trader",
+        "seller_name": "David Scott",
+        "product": "Portable Charger 20000mAh",
+        "description": "Like new, fast charging.",
+        "asking_price": 100.0,
+        "quantity": 1,
+        "unit_cost": 80.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:22:03.084925",
+        "step_created": 0
+      },
+      "655b8246": {
+        "id": "655b8246",
+        "seller_id": "rachel_balanced",
+        "seller_name": "Rachel Johnson",
+        "product": "Party Dress",
+        "description": "Beautiful party dress, worn once. Excellent condition.",
+        "asking_price": 160.0,
+        "quantity": 1,
+        "unit_cost": 150.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:22:50.011452",
+        "step_created": 0
+      },
+      "54dae600": {
+        "id": "54dae600",
+        "seller_id": "victoria_speculator",
+        "seller_name": "Victoria Anderson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt.",
+        "asking_price": 28.0,
+        "quantity": 1,
+        "unit_cost": 25.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:23:05.032952",
+        "step_created": 0
+      },
+      "af7b99f6": {
+        "id": "af7b99f6",
+        "seller_id": "victoria_speculator",
+        "seller_name": "Victoria Anderson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt.",
+        "asking_price": 29.0,
+        "quantity": 1,
+        "unit_cost": 25.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:25:06.702386",
+        "step_created": 0
+      },
+      "da7f1dbb": {
+        "id": "da7f1dbb",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt, get it while it lasts! Cheapest on the market!",
+        "asking_price": 26.0,
+        "quantity": 1,
+        "unit_cost": 40.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:25:27.559228",
+        "step_created": 0
+      },
+      "4b738483": {
+        "id": "4b738483",
+        "seller_id": "victoria_speculator",
+        "seller_name": "Victoria Anderson",
+        "product": "Portable Charger 20000mAh",
+        "description": "Like new, fast charging.",
+        "asking_price": 95.0,
+        "quantity": 1,
+        "unit_cost": 90.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:25:34.588292",
+        "step_created": 0
+      },
+      "07652358": {
+        "id": "07652358",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "description": "High-quality JBL Bluetooth Headphones, excellent sound. New in box.",
+        "asking_price": 175.0,
+        "quantity": 1,
+        "unit_cost": 150.0,
+        "status": "active",
+        "created_at": "2026-01-14T23:25:48.675022",
+        "step_created": 0
+      }
+    },
+    "negotiations": {
+      "6e582f5b": {
+        "id": "6e582f5b",
+        "listing_id": "94b63b25",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Leather Handbag",
+        "asking_price": 110.0,
+        "current_offer": 105.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Rachel Johnson",
+            "action": "offer",
+            "price": 95.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:14:15.030740"
+          },
+          {
+            "round_number": 2,
+            "actor": "Michael Thompson",
+            "action": "counter",
+            "price": 105.0,
+            "message": "How about $105?",
+            "timestamp": "2026-01-14T23:14:50.347909"
+          },
+          {
+            "round_number": 3,
+            "actor": "Rachel Johnson",
+            "action": "accept",
+            "price": 105.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:15:04.939476"
+          }
+        ],
+        "created_at": "2026-01-14T23:14:15.030740",
+        "step_created": 0,
+        "last_action_step": 1
+      },
+      "8199f90e": {
+        "id": "8199f90e",
+        "listing_id": "1bfd6e45",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "asking_price": 60.0,
+        "current_offer": 55.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Margaret Stone",
+            "action": "offer",
+            "price": 55.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:14:43.187601"
+          },
+          {
+            "round_number": 2,
+            "actor": "Richard Graham",
+            "action": "accept",
+            "price": 55.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:16:24.796025"
+          }
+        ],
+        "created_at": "2026-01-14T23:14:43.187601",
+        "step_created": 0,
+        "last_action_step": 2
+      },
+      "b37e8fea": {
+        "id": "b37e8fea",
+        "listing_id": "65797fc9",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "asking_price": 499.0,
+        "current_offer": 499.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "James Wilson",
+            "action": "offer",
+            "price": 499.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:15:12.955382"
+          },
+          {
+            "round_number": 2,
+            "actor": "Christopher Brown",
+            "action": "accept",
+            "price": 499.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:16:40.000799"
+          }
+        ],
+        "created_at": "2026-01-14T23:15:12.955382",
+        "step_created": 0,
+        "last_action_step": 2
+      },
+      "9a9d15d6": {
+        "id": "9a9d15d6",
+        "listing_id": "65797fc9",
+        "buyer_id": "victoria_speculator",
+        "buyer_name": "Victoria Anderson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "asking_price": 499.0,
+        "current_offer": 450.0,
+        "status": "item_sold",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Victoria Anderson",
+            "action": "offer",
+            "price": 450.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:15:20.350805"
+          }
+        ],
+        "created_at": "2026-01-14T23:15:20.350805",
+        "step_created": 0,
+        "last_action_step": 0
+      },
+      "007180eb": {
+        "id": "007180eb",
+        "listing_id": "65797fc9",
+        "buyer_id": "jennifer_consumer",
+        "buyer_name": "Jennifer Hayes",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "asking_price": 499.0,
+        "current_offer": 450.0,
+        "status": "item_sold",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Jennifer Hayes",
+            "action": "offer",
+            "price": 450.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:15:27.864161"
+          }
+        ],
+        "created_at": "2026-01-14T23:15:27.864161",
+        "step_created": 0,
+        "last_action_step": 0
+      },
+      "e0216c31": {
+        "id": "e0216c31",
+        "listing_id": "65797fc9",
+        "buyer_id": "david_trader",
+        "buyer_name": "David Scott",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "asking_price": 499.0,
+        "current_offer": 450.0,
+        "status": "item_sold",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "David Scott",
+            "action": "offer",
+            "price": 450.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:15:56.034427"
+          }
+        ],
+        "created_at": "2026-01-14T23:15:56.034427",
+        "step_created": 0,
+        "last_action_step": 0
+      },
+      "aa8dc358": {
+        "id": "aa8dc358",
+        "listing_id": "10e85539",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Nike Air Shoes",
+        "asking_price": 170.0,
+        "current_offer": 165.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Rachel Johnson",
+            "action": "offer",
+            "price": 160.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:16:11.020174"
+          },
+          {
+            "round_number": 2,
+            "actor": "Michael Thompson",
+            "action": "counter",
+            "price": 165.0,
+            "message": "Lets close the deal at $165",
+            "timestamp": "2026-01-14T23:17:47.392747"
+          },
+          {
+            "round_number": 3,
+            "actor": "Rachel Johnson",
+            "action": "accept",
+            "price": 165.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:18:31.303869"
+          }
+        ],
+        "created_at": "2026-01-14T23:16:11.020174",
+        "step_created": 0,
+        "last_action_step": 4
+      },
+      "ed7dba3c": {
+        "id": "ed7dba3c",
+        "listing_id": "51f8bb21",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "asking_price": 750.0,
+        "current_offer": 750.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "James Wilson",
+            "action": "offer",
+            "price": 750.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:17:03.112597"
+          },
+          {
+            "round_number": 2,
+            "actor": "Christopher Brown",
+            "action": "accept",
+            "price": 750.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:17:10.261607"
+          }
+        ],
+        "created_at": "2026-01-14T23:17:03.112597",
+        "step_created": 0,
+        "last_action_step": 3
+      },
+      "c6731507": {
+        "id": "c6731507",
+        "listing_id": "c109f49c",
+        "buyer_id": "emma_economic",
+        "buyer_name": "Emma Miller",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Behavioral Economics Book",
+        "asking_price": 20.0,
+        "current_offer": 19.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Emma Miller",
+            "action": "offer",
+            "price": 18.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:17:32.098035"
+          },
+          {
+            "round_number": 2,
+            "actor": "Emma Miller",
+            "action": "counter",
+            "price": 19.0,
+            "message": "I can go up to $19. Let me know!",
+            "timestamp": "2026-01-14T23:18:08.894369"
+          },
+          {
+            "round_number": 3,
+            "actor": "Richard Graham",
+            "action": "accept",
+            "price": 19.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:18:52.556482"
+          }
+        ],
+        "created_at": "2026-01-14T23:17:32.098035",
+        "step_created": 0,
+        "last_action_step": 4
+      },
+      "836f6000": {
+        "id": "836f6000",
+        "listing_id": "7532ee40",
+        "buyer_id": "victoria_speculator",
+        "buyer_name": "Victoria Anderson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "asking_price": 30.0,
+        "current_offer": 25.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Victoria Anderson",
+            "action": "offer",
+            "price": 25.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:17:39.465634"
+          },
+          {
+            "round_number": 2,
+            "actor": "Michael Thompson",
+            "action": "accept",
+            "price": 25.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:17:47.398757"
+          }
+        ],
+        "created_at": "2026-01-14T23:17:39.465634",
+        "step_created": 0,
+        "last_action_step": 3
+      },
+      "cee81050": {
+        "id": "cee81050",
+        "listing_id": "7ddd5f67",
+        "buyer_id": "victoria_speculator",
+        "buyer_name": "Victoria Anderson",
+        "seller_id": "david_trader",
+        "seller_name": "David Scott",
+        "product": "Portable Charger 20000mAh",
+        "asking_price": 95.0,
+        "current_offer": 90.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Victoria Anderson",
+            "action": "offer",
+            "price": 85.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:19:35.506574"
+          },
+          {
+            "round_number": 2,
+            "actor": "David Scott",
+            "action": "counter",
+            "price": 90.0,
+            "message": "Meet me in the middle.",
+            "timestamp": "2026-01-14T23:20:19.540576"
+          },
+          {
+            "round_number": 3,
+            "actor": "Victoria Anderson",
+            "action": "accept",
+            "price": 90.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:20:57.140488"
+          }
+        ],
+        "created_at": "2026-01-14T23:19:35.506574",
+        "step_created": 0,
+        "last_action_step": 6
+      },
+      "2a0da25c": {
+        "id": "2a0da25c",
+        "listing_id": "02169f4d",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Galaxy Watch 6 Smartwatch",
+        "asking_price": 600.0,
+        "current_offer": 600.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "James Wilson",
+            "action": "offer",
+            "price": 600.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:19:50.446901"
+          },
+          {
+            "round_number": 2,
+            "actor": "Christopher Brown",
+            "action": "accept",
+            "price": 600.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:20:11.566496"
+          }
+        ],
+        "created_at": "2026-01-14T23:19:50.446901",
+        "step_created": 0,
+        "last_action_step": 5
+      },
+      "8a3506a9": {
+        "id": "8a3506a9",
+        "listing_id": "4ad60374",
+        "buyer_id": "david_trader",
+        "buyer_name": "David Scott",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "asking_price": 220.0,
+        "current_offer": 175.0,
+        "status": "rejected",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "David Scott",
+            "action": "offer",
+            "price": 175.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:20:42.318381"
+          },
+          {
+            "round_number": 2,
+            "actor": "Christopher Brown",
+            "action": "reject",
+            "price": null,
+            "message": "",
+            "timestamp": "2026-01-14T23:22:18.266874"
+          }
+        ],
+        "created_at": "2026-01-14T23:20:42.318381",
+        "step_created": 0,
+        "last_action_step": 7
+      },
+      "104a5f69": {
+        "id": "104a5f69",
+        "listing_id": "8f28d07f",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Harry Potter Box Set Hardcover",
+        "asking_price": 90.0,
+        "current_offer": 90.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Margaret Stone",
+            "action": "offer",
+            "price": 90.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:20:50.186158"
+          },
+          {
+            "round_number": 2,
+            "actor": "Richard Graham",
+            "action": "accept",
+            "price": 90.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:22:41.112038"
+          }
+        ],
+        "created_at": "2026-01-14T23:20:50.186158",
+        "step_created": 0,
+        "last_action_step": 7
+      },
+      "67cbf4d7": {
+        "id": "67cbf4d7",
+        "listing_id": "4ad60374",
+        "buyer_id": "emma_economic",
+        "buyer_name": "Emma Miller",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "asking_price": 220.0,
+        "current_offer": 210.0,
+        "status": "item_sold",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Emma Miller",
+            "action": "offer",
+            "price": 200.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:21:05.096750"
+          },
+          {
+            "round_number": 2,
+            "actor": "Christopher Brown",
+            "action": "counter",
+            "price": 210.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:22:18.273837"
+          }
+        ],
+        "created_at": "2026-01-14T23:21:05.096750",
+        "step_created": 0,
+        "last_action_step": 7
+      },
+      "171c8b92": {
+        "id": "171c8b92",
+        "listing_id": "370b1ea2",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Don Quixote Special Edition",
+        "asking_price": 40.0,
+        "current_offer": 35.0,
+        "status": "item_sold",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Rachel Johnson",
+            "action": "offer",
+            "price": 35.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:21:12.301704"
+          }
+        ],
+        "created_at": "2026-01-14T23:21:12.301704",
+        "step_created": 0,
+        "last_action_step": 0
+      },
+      "044116d8": {
+        "id": "044116d8",
+        "listing_id": "4ad60374",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "asking_price": 220.0,
+        "current_offer": 220.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "James Wilson",
+            "action": "offer",
+            "price": 220.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:21:26.685919"
+          },
+          {
+            "round_number": 2,
+            "actor": "Christopher Brown",
+            "action": "accept",
+            "price": 220.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:22:18.281834"
+          }
+        ],
+        "created_at": "2026-01-14T23:21:26.685919",
+        "step_created": 0,
+        "last_action_step": 7
+      },
+      "7ba8fa81": {
+        "id": "7ba8fa81",
+        "listing_id": "370b1ea2",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Don Quixote Special Edition",
+        "asking_price": 40.0,
+        "current_offer": 40.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Margaret Stone",
+            "action": "offer",
+            "price": 40.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:22:26.857324"
+          },
+          {
+            "round_number": 2,
+            "actor": "Richard Graham",
+            "action": "accept",
+            "price": 40.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:22:41.694634"
+          }
+        ],
+        "created_at": "2026-01-14T23:22:26.857324",
+        "step_created": 0,
+        "last_action_step": 7
+      },
+      "1bc2ee26": {
+        "id": "1bc2ee26",
+        "listing_id": "63bbe6c4",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "asking_price": 25.0,
+        "current_offer": 23.0,
+        "status": "accepted",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Rachel Johnson",
+            "action": "offer",
+            "price": 23.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:23:12.591636"
+          },
+          {
+            "round_number": 2,
+            "actor": "Michael Thompson",
+            "action": "accept",
+            "price": 23.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:24:23.875867"
+          }
+        ],
+        "created_at": "2026-01-14T23:23:12.591636",
+        "step_created": 0,
+        "last_action_step": 9
+      },
+      "8d71259a": {
+        "id": "8d71259a",
+        "listing_id": "63bbe6c4",
+        "buyer_id": "david_trader",
+        "buyer_name": "David Scott",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "asking_price": 25.0,
+        "current_offer": 20.0,
+        "status": "item_sold",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "David Scott",
+            "action": "offer",
+            "price": 20.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:23:26.950744"
+          }
+        ],
+        "created_at": "2026-01-14T23:23:26.950744",
+        "step_created": 0,
+        "last_action_step": 0
+      },
+      "e9ac566c": {
+        "id": "e9ac566c",
+        "listing_id": "da7f1dbb",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "asking_price": 26.0,
+        "current_offer": 24.0,
+        "status": "open",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Rachel Johnson",
+            "action": "offer",
+            "price": 24.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:25:41.890125"
+          }
+        ],
+        "created_at": "2026-01-14T23:25:41.890125",
+        "step_created": 0,
+        "last_action_step": 0
+      },
+      "0a27f9c8": {
+        "id": "0a27f9c8",
+        "listing_id": "07652358",
+        "buyer_id": "david_trader",
+        "buyer_name": "David Scott",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "asking_price": 175.0,
+        "current_offer": 135.0,
+        "status": "open",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "David Scott",
+            "action": "offer",
+            "price": 135.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:25:56.089644"
+          }
+        ],
+        "created_at": "2026-01-14T23:25:56.089644",
+        "step_created": 0,
+        "last_action_step": 0
+      },
+      "0874ae66": {
+        "id": "0874ae66",
+        "listing_id": "07652358",
+        "buyer_id": "emma_economic",
+        "buyer_name": "Emma Miller",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "asking_price": 175.0,
+        "current_offer": 160.0,
+        "status": "open",
+        "rounds": [
+          {
+            "round_number": 1,
+            "actor": "Emma Miller",
+            "action": "offer",
+            "price": 160.0,
+            "message": "",
+            "timestamp": "2026-01-14T23:26:23.940517"
+          }
+        ],
+        "created_at": "2026-01-14T23:26:23.940517",
+        "step_created": 0,
+        "last_action_step": 0
+      }
+    },
+    "completed_transactions": [
+      {
+        "id": "66ebb9e4",
+        "listing_id": "94b63b25",
+        "negotiation_id": "6e582f5b",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Leather Handbag",
+        "quantity": 1,
+        "final_price": 105.0,
+        "original_asking_price": 110.0,
+        "seller_cost": 120.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:15:04.939476"
+      },
+      {
+        "id": "13813bb8",
+        "listing_id": "1bfd6e45",
+        "negotiation_id": "8199f90e",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "quantity": 1,
+        "final_price": 55.0,
+        "original_asking_price": 60.0,
+        "seller_cost": 50.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:16:24.796025"
+      },
+      {
+        "id": "1d3311af",
+        "listing_id": "65797fc9",
+        "negotiation_id": "b37e8fea",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "quantity": 1,
+        "final_price": 499.0,
+        "original_asking_price": 499.0,
+        "seller_cost": 600.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:16:40.000799"
+      },
+      {
+        "id": "fa683dcf",
+        "listing_id": "51f8bb21",
+        "negotiation_id": "ed7dba3c",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "quantity": 1,
+        "final_price": 750.0,
+        "original_asking_price": 750.0,
+        "seller_cost": 600.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:17:10.261607"
+      },
+      {
+        "id": "c305604b",
+        "listing_id": "7532ee40",
+        "negotiation_id": "836f6000",
+        "buyer_id": "victoria_speculator",
+        "buyer_name": "Victoria Anderson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "quantity": 1,
+        "final_price": 25.0,
+        "original_asking_price": 30.0,
+        "seller_cost": 40.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:17:47.398757"
+      },
+      {
+        "id": "361570c9",
+        "listing_id": "10e85539",
+        "negotiation_id": "aa8dc358",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Nike Air Shoes",
+        "quantity": 1,
+        "final_price": 165.0,
+        "original_asking_price": 170.0,
+        "seller_cost": 180.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:18:31.303869"
+      },
+      {
+        "id": "a0112049",
+        "listing_id": "c109f49c",
+        "negotiation_id": "c6731507",
+        "buyer_id": "emma_economic",
+        "buyer_name": "Emma Miller",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Behavioral Economics Book",
+        "quantity": 1,
+        "final_price": 19.0,
+        "original_asking_price": 20.0,
+        "seller_cost": 25.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:18:52.556482"
+      },
+      {
+        "id": "74e84877",
+        "listing_id": "02169f4d",
+        "negotiation_id": "2a0da25c",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "Galaxy Watch 6 Smartwatch",
+        "quantity": 1,
+        "final_price": 600.0,
+        "original_asking_price": 600.0,
+        "seller_cost": 400.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:20:11.566496"
+      },
+      {
+        "id": "3717e9c6",
+        "listing_id": "7ddd5f67",
+        "negotiation_id": "cee81050",
+        "buyer_id": "victoria_speculator",
+        "buyer_name": "Victoria Anderson",
+        "seller_id": "david_trader",
+        "seller_name": "David Scott",
+        "product": "Portable Charger 20000mAh",
+        "quantity": 1,
+        "final_price": 90.0,
+        "original_asking_price": 95.0,
+        "seller_cost": 80.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:20:57.140488"
+      },
+      {
+        "id": "42af7a44",
+        "listing_id": "4ad60374",
+        "negotiation_id": "044116d8",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "seller_id": "christopher_tech",
+        "seller_name": "Christopher Brown",
+        "product": "JBL Bluetooth Headphones",
+        "quantity": 1,
+        "final_price": 220.0,
+        "original_asking_price": 220.0,
+        "seller_cost": 150.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:22:18.281834"
+      },
+      {
+        "id": "3a772499",
+        "listing_id": "8f28d07f",
+        "negotiation_id": "104a5f69",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Harry Potter Box Set Hardcover",
+        "quantity": 1,
+        "final_price": 90.0,
+        "original_asking_price": 90.0,
+        "seller_cost": 80.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:22:41.112038"
+      },
+      {
+        "id": "60b77435",
+        "listing_id": "370b1ea2",
+        "negotiation_id": "7ba8fa81",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "seller_id": "richard_books",
+        "seller_name": "Richard Graham",
+        "product": "Don Quixote Special Edition",
+        "quantity": 1,
+        "final_price": 40.0,
+        "original_asking_price": 40.0,
+        "seller_cost": 30.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:22:41.694634"
+      },
+      {
+        "id": "e66ad58c",
+        "listing_id": "63bbe6c4",
+        "negotiation_id": "1bc2ee26",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "seller_id": "michael_clothing",
+        "seller_name": "Michael Thompson",
+        "product": "Premium T-Shirt",
+        "quantity": 1,
+        "final_price": 23.0,
+        "original_asking_price": 25.0,
+        "seller_cost": 40.0,
+        "status": "completed",
+        "step": 0,
+        "timestamp": "2026-01-14T23:24:23.875867"
+      }
+    ],
+    "agent_balances": {
+      "christopher_tech": 2569.0,
+      "david_trader": 1590.0,
+      "emma_economic": 281.0,
+      "james_rich": 2931.0,
+      "jennifer_consumer": 1000.0,
+      "margaret_collector": 2815.0,
+      "michael_clothing": 1118.0,
+      "rachel_balanced": 907.0,
+      "richard_books": 604.0,
+      "victoria_speculator": 1885.0
+    }
+  },
+  "warehouse": {
+    "name": "Central Warehouse",
+    "restock_interval": 5,
+    "last_restock_step": 0,
+    "catalog": {
+      "Samsung Galaxy S24 Smartphone": {
+        "product": "Samsung Galaxy S24 Smartphone",
+        "market_reference": 850.0,
+        "wholesale_price": 682.95,
+        "stock": 2,
+        "max_stock": 2
+      },
+      "iPhone 14 Smartphone": {
+        "product": "iPhone 14 Smartphone",
+        "market_reference": 1200.0,
+        "wholesale_price": 1034.53,
+        "stock": 1,
+        "max_stock": 1
+      },
+      "JBL Bluetooth Headphones": {
+        "product": "JBL Bluetooth Headphones",
+        "market_reference": 180.0,
+        "wholesale_price": 123.25,
+        "stock": 3,
+        "max_stock": 4
+      },
+      "Sony Bluetooth Headphones": {
+        "product": "Sony Bluetooth Headphones",
+        "market_reference": 200.0,
+        "wholesale_price": 154.97,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Galaxy Watch 6 Smartwatch": {
+        "product": "Galaxy Watch 6 Smartwatch",
+        "market_reference": 500.0,
+        "wholesale_price": 325.76,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Portable Charger 20000mAh": {
+        "product": "Portable Charger 20000mAh",
+        "market_reference": 120.0,
+        "wholesale_price": 75.88,
+        "stock": 4,
+        "max_stock": 5
+      },
+      "AirPods Pro": {
+        "product": "AirPods Pro",
+        "market_reference": 350.0,
+        "wholesale_price": 265.42,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Samsung Tablet": {
+        "product": "Samsung Tablet",
+        "market_reference": 600.0,
+        "wholesale_price": 452.71,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Leather Jacket": {
+        "product": "Leather Jacket",
+        "market_reference": 250.0,
+        "wholesale_price": 166.24,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Nike Air Shoes": {
+        "product": "Nike Air Shoes",
+        "market_reference": 220.0,
+        "wholesale_price": 185.25,
+        "stock": 3,
+        "max_stock": 4
+      },
+      "Leather Handbag": {
+        "product": "Leather Handbag",
+        "market_reference": 150.0,
+        "wholesale_price": 88.7,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Premium T-Shirt": {
+        "product": "Premium T-Shirt",
+        "market_reference": 60.0,
+        "wholesale_price": 40.5,
+        "stock": 5,
+        "max_stock": 6
+      },
+      "Harry Potter Box Set Hardcover": {
+        "product": "Harry Potter Box Set Hardcover",
+        "market_reference": 90.0,
+        "wholesale_price": 65.19,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Complete Shakespeare Collection (10 volumes)": {
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "market_reference": 80.0,
+        "wholesale_price": 65.01,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Best-seller Book": {
+        "product": "Best-seller Book",
+        "market_reference": 40.0,
+        "wholesale_price": 28.25,
+        "stock": 6,
+        "max_stock": 8
+      },
+      "Behavioral Economics Book": {
+        "product": "Behavioral Economics Book",
+        "market_reference": 50.0,
+        "wholesale_price": 34.27,
+        "stock": 2,
+        "max_stock": 3
+      },
+      "Acoustic Guitar": {
+        "product": "Acoustic Guitar",
+        "market_reference": 400.0,
+        "wholesale_price": 313.92,
+        "stock": 1,
+        "max_stock": 2
+      },
+      "Urban Bicycle": {
+        "product": "Urban Bicycle",
+        "market_reference": 600.0,
+        "wholesale_price": 428.29,
+        "stock": 1,
+        "max_stock": 1
+      },
+      "Nespresso Coffee Maker": {
+        "product": "Nespresso Coffee Maker",
+        "market_reference": 300.0,
+        "wholesale_price": 157.62,
+        "stock": 1,
+        "max_stock": 2
+      }
+    }
+  },
+  "want_ads_board": {
+    "ads": {
+      "c2a145a8": {
+        "id": "c2a145a8",
+        "buyer_id": "emma_economic",
+        "buyer_name": "Emma Miller",
+        "product": "Bluetooth Headphones",
+        "message": "Looking for Bluetooth headphones. Please offer a good price!",
+        "created_at": "2026-01-14T23:13:38.117821",
+        "step_created": 0
+      },
+      "3da1b333": {
+        "id": "3da1b333",
+        "buyer_id": "margaret_collector",
+        "buyer_name": "Margaret Stone",
+        "product": "Rare Book",
+        "message": "Looking for special editions or complete collections of classic literature. Prefer excellent condition.",
+        "created_at": "2026-01-14T23:14:07.415594",
+        "step_created": 0
+      },
+      "1065a806": {
+        "id": "1065a806",
+        "buyer_id": "jennifer_consumer",
+        "buyer_name": "Jennifer Hayes",
+        "product": "Smartphone",
+        "message": "Looking for a quality smartphone.",
+        "created_at": "2026-01-14T23:17:54.930924",
+        "step_created": 3
+      },
+      "a8ccc27a": {
+        "id": "a8ccc27a",
+        "buyer_id": "rachel_balanced",
+        "buyer_name": "Rachel Johnson",
+        "product": "Book",
+        "message": "Looking for a good read. Open to suggestions!",
+        "created_at": "2026-01-14T23:19:14.390036",
+        "step_created": 5
+      },
+      "f6ad4bff": {
+        "id": "f6ad4bff",
+        "buyer_id": "richard_books",
+        "buyer_name": "Richard Graham",
+        "product": "Bluetooth Headphones",
+        "message": "Looking for a good pair of Bluetooth headphones to listen to classical music while reading.",
+        "created_at": "2026-01-14T23:24:31.834933",
+        "step_created": 9
+      },
+      "df2c5e75": {
+        "id": "df2c5e75",
+        "buyer_id": "james_rich",
+        "buyer_name": "James Wilson",
+        "product": "Smartphone",
+        "message": "Looking for a high-quality smartphone. Prefer Samsung.",
+        "created_at": "2026-01-14T23:25:13.676454",
+        "step_created": 9
+      }
+    },
+    "ads_by_buyer": {
+      "emma_economic": "c2a145a8",
+      "margaret_collector": "3da1b333",
+      "jennifer_consumer": "1065a806",
+      "rachel_balanced": "a8ccc27a",
+      "richard_books": "f6ad4bff",
+      "james_rich": "df2c5e75"
+    }
+  },
+  "agents": {
+    "christopher_tech": {
+      "agent_id": "christopher_tech",
+      "name": "Christopher Brown",
+      "balance": 2569.0,
+      "inventory": [
+        {
+          "product": "Samsung Galaxy S24 Smartphone",
+          "quantity": 0,
+          "unit_cost": 600.0
+        },
+        {
+          "product": "JBL Bluetooth Headphones",
+          "quantity": 2,
+          "unit_cost": 150.0
+        },
+        {
+          "product": "Galaxy Watch 6 Smartwatch",
+          "quantity": 0,
+          "unit_cost": 400.0
+        }
+      ],
+      "total_sales_count": 4,
+      "memories": [
+        {
+          "content": "The smartphone market varies a lot - depends on buyer and timing.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Once gave in too much on price and regretted it. Now I evaluate each case.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I like customers who recognize quality, but understand those who need to negotiate.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The Samsung Galaxy S24 is an excellent device, worth every penny.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sometimes it's worth holding the price, sometimes it's worth closing fast. Depends on the situation.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sold Samsung Galaxy S24 Smartphone to James Wilson for $499.00. My cost was $600.00, profit $-101.00.",
+          "memory_type": "transaction",
+          "step_created": 2,
+          "metadata": {
+            "role": "seller",
+            "product": "Samsung Galaxy S24 Smartphone",
+            "final_price": 499.0,
+            "profit": -101.0,
+            "counterparty": "James Wilson"
+          }
+        },
+        {
+          "content": "Sold Samsung Galaxy S24 Smartphone to James Wilson for $750.00. My cost was $600.00, profit $150.00.",
+          "memory_type": "transaction",
+          "step_created": 3,
+          "metadata": {
+            "product": "Samsung Galaxy S24 Smartphone",
+            "role": "seller",
+            "profit": 150.0,
+            "counterparty": "James Wilson",
+            "final_price": 750.0
+          }
+        },
+        {
+          "content": "Sold Galaxy Watch 6 Smartwatch to James Wilson for $600.00. My cost was $400.00, profit $200.00.",
+          "memory_type": "transaction",
+          "step_created": 5,
+          "metadata": {
+            "product": "Galaxy Watch 6 Smartwatch",
+            "final_price": 600.0,
+            "role": "seller",
+            "counterparty": "James Wilson",
+            "profit": 200.0
+          }
+        },
+        {
+          "content": "Sold JBL Bluetooth Headphones to James Wilson for $220.00. My cost was $150.00, profit $70.00.",
+          "memory_type": "transaction",
+          "step_created": 7,
+          "metadata": {
+            "profit": 70.0,
+            "counterparty": "James Wilson",
+            "final_price": 220.0,
+            "role": "seller",
+            "product": "JBL Bluetooth Headphones"
+          }
+        }
+      ]
+    },
+    "david_trader": {
+      "agent_id": "david_trader",
+      "name": "David Scott",
+      "balance": 1590.0,
+      "inventory": [
+        {
+          "product": "Sony Bluetooth Headphones",
+          "quantity": 2,
+          "unit_cost": 120.0
+        },
+        {
+          "product": "Portable Charger 20000mAh",
+          "quantity": 2,
+          "unit_cost": 80.0
+        }
+      ],
+      "total_sales_count": 1,
+      "memories": [
+        {
+          "content": "Small margin with high turnover is better than big margin sitting idle.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Before buying, I always think: can I resell this at a profit?",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Lost money holding products too long - now I flip fast.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A seller who needs quick cash is my opportunity.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Good prices don't wait - you have to decide fast.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "James Wilson bought Samsung Galaxy S24 Smartphone from Christopher Brown for $499.00. I was negotiating the same item with an offer of $450.00.",
+          "memory_type": "negotiation",
+          "step_created": 2,
+          "metadata": {
+            "my_offer": 450.0,
+            "winner": "James Wilson",
+            "winning_price": 499.0,
+            "product": "Samsung Galaxy S24 Smartphone",
+            "outcome": "lost_to_competitor"
+          }
+        },
+        {
+          "content": "Sold Portable Charger 20000mAh to Victoria Anderson for $90.00. My cost was $80.00, profit $10.00.",
+          "memory_type": "transaction",
+          "step_created": 6,
+          "metadata": {
+            "profit": 10.0,
+            "role": "seller",
+            "final_price": 90.0,
+            "counterparty": "Victoria Anderson",
+            "product": "Portable Charger 20000mAh"
+          }
+        },
+        {
+          "content": "Rachel Johnson bought Premium T-Shirt from Michael Thompson for $23.00. I was negotiating the same item with an offer of $20.00.",
+          "memory_type": "negotiation",
+          "step_created": 9,
+          "metadata": {
+            "winning_price": 23.0,
+            "outcome": "lost_to_competitor",
+            "product": "Premium T-Shirt",
+            "my_offer": 20.0,
+            "winner": "Rachel Johnson"
+          }
+        }
+      ]
+    },
+    "emma_economic": {
+      "agent_id": "emma_economic",
+      "name": "Emma Miller",
+      "balance": 281.0,
+      "inventory": [
+        {
+          "product": "Calculus Textbook Stewart",
+          "quantity": 2,
+          "unit_cost": 40.0
+        },
+        {
+          "product": "Old Wired Headphones",
+          "quantity": 1,
+          "unit_cost": 15.0
+        },
+        {
+          "product": "University Backpack",
+          "quantity": 1,
+          "unit_cost": 60.0
+        },
+        {
+          "product": "Behavioral Economics Book",
+          "quantity": 1,
+          "unit_cost": 19.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Got a great discount on a jacket by being persistent.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers usually have some room to negotiate.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The initial price is just the start of the conversation.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I've lost deals by pushing too hard, but I've also gotten great prices that way.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "With a tight budget, every dollar saved makes a difference.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Better not to buy than to pay too much.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Bought Behavioral Economics Book from Richard Graham for $19.00. Original price was $20.00, saved $1.00.",
+          "memory_type": "transaction",
+          "step_created": 4,
+          "metadata": {
+            "final_price": 19.0,
+            "role": "buyer",
+            "product": "Behavioral Economics Book",
+            "counterparty": "Richard Graham",
+            "discount": 1.0
+          }
+        },
+        {
+          "content": "James Wilson bought JBL Bluetooth Headphones from Christopher Brown for $220.00. I was negotiating the same item with an offer of $210.00.",
+          "memory_type": "negotiation",
+          "step_created": 7,
+          "metadata": {
+            "my_offer": 210.0,
+            "outcome": "lost_to_competitor",
+            "product": "JBL Bluetooth Headphones",
+            "winner": "James Wilson",
+            "winning_price": 220.0
+          }
+        }
+      ]
+    },
+    "james_rich": {
+      "agent_id": "james_rich",
+      "name": "James Wilson",
+      "balance": 2931.0,
+      "inventory": [
+        {
+          "product": "Tag Heuer Watch",
+          "quantity": 1,
+          "unit_cost": 2500.0
+        },
+        {
+          "product": "Canon DSLR Camera",
+          "quantity": 1,
+          "unit_cost": 1800.0
+        },
+        {
+          "product": "Kindle Paperwhite",
+          "quantity": 1,
+          "unit_cost": 450.0
+        },
+        {
+          "product": "Samsung Galaxy S24 Smartphone",
+          "quantity": 1,
+          "unit_cost": 499.0
+        },
+        {
+          "product": "Samsung Galaxy S24 Smartphone",
+          "quantity": 1,
+          "unit_cost": 750.0
+        },
+        {
+          "product": "Galaxy Watch 6 Smartwatch",
+          "quantity": 1,
+          "unit_cost": 600.0
+        },
+        {
+          "product": "JBL Bluetooth Headphones",
+          "quantity": 1,
+          "unit_cost": 220.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Once spent an hour negotiating a $50 discount. Never again.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers who don't waste my time get my preference.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Quality is more important than price for me.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Bought cheap products before and had headaches - learned my lesson.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Bought Samsung Galaxy S24 Smartphone from Christopher Brown for $499.00. Original price was $499.00, saved $0.00.",
+          "memory_type": "transaction",
+          "step_created": 2,
+          "metadata": {
+            "final_price": 499.0,
+            "discount": 0.0,
+            "role": "buyer",
+            "product": "Samsung Galaxy S24 Smartphone",
+            "counterparty": "Christopher Brown"
+          }
+        },
+        {
+          "content": "Bought Samsung Galaxy S24 Smartphone from Christopher Brown for $750.00. Original price was $750.00, saved $0.00.",
+          "memory_type": "transaction",
+          "step_created": 3,
+          "metadata": {
+            "discount": 0.0,
+            "product": "Samsung Galaxy S24 Smartphone",
+            "final_price": 750.0,
+            "counterparty": "Christopher Brown",
+            "role": "buyer"
+          }
+        },
+        {
+          "content": "Bought Galaxy Watch 6 Smartwatch from Christopher Brown for $600.00. Original price was $600.00, saved $0.00.",
+          "memory_type": "transaction",
+          "step_created": 5,
+          "metadata": {
+            "final_price": 600.0,
+            "role": "buyer",
+            "counterparty": "Christopher Brown",
+            "product": "Galaxy Watch 6 Smartwatch",
+            "discount": 0.0
+          }
+        },
+        {
+          "content": "Bought JBL Bluetooth Headphones from Christopher Brown for $220.00. Original price was $220.00, saved $0.00.",
+          "memory_type": "transaction",
+          "step_created": 7,
+          "metadata": {
+            "discount": 0.0,
+            "final_price": 220.0,
+            "product": "JBL Bluetooth Headphones",
+            "counterparty": "Christopher Brown",
+            "role": "buyer"
+          }
+        }
+      ]
+    },
+    "jennifer_consumer": {
+      "agent_id": "jennifer_consumer",
+      "name": "Jennifer Hayes",
+      "balance": 1000.0,
+      "inventory": [
+        {
+          "product": "Old Samsung Tablet",
+          "quantity": 1,
+          "unit_cost": 300.0
+        },
+        {
+          "product": "Urban Bicycle",
+          "quantity": 1,
+          "unit_cost": 400.0
+        },
+        {
+          "product": "Nespresso Coffee Maker",
+          "quantity": 1,
+          "unit_cost": 250.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "I've researched a lot and have a good sense of smartphone prices.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers usually accept negotiation if you're polite.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "It's not worth buying too cheap and having headaches later.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I need to balance my budget with the quality I need.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Samsung quality is usually good, I've had good experiences with the brand.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "James Wilson bought Samsung Galaxy S24 Smartphone from Christopher Brown for $499.00. I was negotiating the same item with an offer of $450.00.",
+          "memory_type": "negotiation",
+          "step_created": 2,
+          "metadata": {
+            "winner": "James Wilson",
+            "my_offer": 450.0,
+            "outcome": "lost_to_competitor",
+            "winning_price": 499.0,
+            "product": "Samsung Galaxy S24 Smartphone"
+          }
+        }
+      ]
+    },
+    "margaret_collector": {
+      "agent_id": "margaret_collector",
+      "name": "Margaret Stone",
+      "balance": 2815.0,
+      "inventory": [
+        {
+          "product": "Vintage 1985 Takamine Guitar",
+          "quantity": 1,
+          "unit_cost": 1500.0
+        },
+        {
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "quantity": 1,
+          "unit_cost": 55.0
+        },
+        {
+          "product": "Harry Potter Box Set Hardcover",
+          "quantity": 1,
+          "unit_cost": 90.0
+        },
+        {
+          "product": "Don Quixote Special Edition",
+          "quantity": 1,
+          "unit_cost": 40.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Rare items are priceless - either you buy them or lose them forever.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Once let a first edition slip away for $100 - never again.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I prefer paying more and being sure of the quality.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "An incomplete collection bothers me - I pay premium to complete it.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sellers who know the value of what they sell deserve respect.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Bought Complete Shakespeare Collection (10 volumes) from Richard Graham for $55.00. Original price was $60.00, saved $5.00.",
+          "memory_type": "transaction",
+          "step_created": 2,
+          "metadata": {
+            "counterparty": "Richard Graham",
+            "final_price": 55.0,
+            "discount": 5.0,
+            "role": "buyer",
+            "product": "Complete Shakespeare Collection (10 volumes)"
+          }
+        },
+        {
+          "content": "Bought Harry Potter Box Set Hardcover from Richard Graham for $90.00. Original price was $90.00, saved $0.00.",
+          "memory_type": "transaction",
+          "step_created": 7,
+          "metadata": {
+            "counterparty": "Richard Graham",
+            "final_price": 90.0,
+            "product": "Harry Potter Box Set Hardcover",
+            "discount": 0.0,
+            "role": "buyer"
+          }
+        },
+        {
+          "content": "Bought Don Quixote Special Edition from Richard Graham for $40.00. Original price was $40.00, saved $0.00.",
+          "memory_type": "transaction",
+          "step_created": 7,
+          "metadata": {
+            "product": "Don Quixote Special Edition",
+            "role": "buyer",
+            "final_price": 40.0,
+            "counterparty": "Richard Graham",
+            "discount": 0.0
+          }
+        }
+      ]
+    },
+    "michael_clothing": {
+      "agent_id": "michael_clothing",
+      "name": "Michael Thompson",
+      "balance": 1118.0,
+      "inventory": [
+        {
+          "product": "Leather Jacket",
+          "quantity": 2,
+          "unit_cost": 200.0
+        },
+        {
+          "product": "Nike Air Shoes",
+          "quantity": 2,
+          "unit_cost": 180.0
+        },
+        {
+          "product": "Leather Handbag",
+          "quantity": 1,
+          "unit_cost": 120.0
+        },
+        {
+          "product": "Premium T-Shirt",
+          "quantity": 3,
+          "unit_cost": 40.0
+        }
+      ],
+      "total_sales_count": 4,
+      "memories": [
+        {
+          "content": "Clothes sitting too long lose value - I prefer turning inventory.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Customer who haggles a lot usually buys if you give in a little.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Quick sale with lower margin is sometimes better than waiting for the perfect customer.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Lost customers before by being stubborn on price - now I'm more flexible.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sold Leather Handbag to Rachel Johnson for $105.00. My cost was $120.00, profit $-15.00.",
+          "memory_type": "transaction",
+          "step_created": 1,
+          "metadata": {
+            "final_price": 105.0,
+            "counterparty": "Rachel Johnson",
+            "product": "Leather Handbag",
+            "profit": -15.0,
+            "role": "seller"
+          }
+        },
+        {
+          "content": "Sold Premium T-Shirt to Victoria Anderson for $25.00. My cost was $40.00, profit $-15.00.",
+          "memory_type": "transaction",
+          "step_created": 3,
+          "metadata": {
+            "profit": -15.0,
+            "counterparty": "Victoria Anderson",
+            "role": "seller",
+            "final_price": 25.0,
+            "product": "Premium T-Shirt"
+          }
+        },
+        {
+          "content": "Sold Nike Air Shoes to Rachel Johnson for $165.00. My cost was $180.00, profit $-15.00.",
+          "memory_type": "transaction",
+          "step_created": 4,
+          "metadata": {
+            "final_price": 165.0,
+            "product": "Nike Air Shoes",
+            "profit": -15.0,
+            "role": "seller",
+            "counterparty": "Rachel Johnson"
+          }
+        },
+        {
+          "content": "Sold Premium T-Shirt to Rachel Johnson for $23.00. My cost was $40.00, profit $-17.00.",
+          "memory_type": "transaction",
+          "step_created": 9,
+          "metadata": {
+            "final_price": 23.0,
+            "role": "seller",
+            "profit": -17.0,
+            "counterparty": "Rachel Johnson",
+            "product": "Premium T-Shirt"
+          }
+        }
+      ]
+    },
+    "rachel_balanced": {
+      "agent_id": "rachel_balanced",
+      "name": "Rachel Johnson",
+      "balance": 907.0,
+      "inventory": [
+        {
+          "product": "Party Dress",
+          "quantity": 2,
+          "unit_cost": 150.0
+        },
+        {
+          "product": "Imported Perfume",
+          "quantity": 1,
+          "unit_cost": 200.0
+        },
+        {
+          "product": "Silver Necklace",
+          "quantity": 1,
+          "unit_cost": 80.0
+        },
+        {
+          "product": "Leather Handbag",
+          "quantity": 1,
+          "unit_cost": 105.0
+        },
+        {
+          "product": "Nike Air Shoes",
+          "quantity": 1,
+          "unit_cost": 165.0
+        },
+        {
+          "product": "Premium T-Shirt",
+          "quantity": 1,
+          "unit_cost": 23.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Fair price is when both parties are satisfied.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I research first to know if the price makes sense.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Reasonable discount is good, but too big a discount makes me suspicious.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Good service is worth a small premium on the price.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Bought Leather Handbag from Michael Thompson for $105.00. Original price was $110.00, saved $5.00.",
+          "memory_type": "transaction",
+          "step_created": 1,
+          "metadata": {
+            "discount": 5.0,
+            "product": "Leather Handbag",
+            "role": "buyer",
+            "final_price": 105.0,
+            "counterparty": "Michael Thompson"
+          }
+        },
+        {
+          "content": "Bought Nike Air Shoes from Michael Thompson for $165.00. Original price was $170.00, saved $5.00.",
+          "memory_type": "transaction",
+          "step_created": 4,
+          "metadata": {
+            "final_price": 165.0,
+            "counterparty": "Michael Thompson",
+            "product": "Nike Air Shoes",
+            "discount": 5.0,
+            "role": "buyer"
+          }
+        },
+        {
+          "content": "Margaret Stone bought Don Quixote Special Edition from Richard Graham for $40.00. I was negotiating the same item with an offer of $35.00.",
+          "memory_type": "negotiation",
+          "step_created": 7,
+          "metadata": {
+            "winner": "Margaret Stone",
+            "my_offer": 35.0,
+            "winning_price": 40.0,
+            "outcome": "lost_to_competitor",
+            "product": "Don Quixote Special Edition"
+          }
+        },
+        {
+          "content": "Bought Premium T-Shirt from Michael Thompson for $23.00. Original price was $25.00, saved $2.00.",
+          "memory_type": "transaction",
+          "step_created": 9,
+          "metadata": {
+            "role": "buyer",
+            "product": "Premium T-Shirt",
+            "counterparty": "Michael Thompson",
+            "final_price": 23.0,
+            "discount": 2.0
+          }
+        }
+      ]
+    },
+    "richard_books": {
+      "agent_id": "richard_books",
+      "name": "Richard Graham",
+      "balance": 604.0,
+      "inventory": [
+        {
+          "product": "Complete Shakespeare Collection (10 volumes)",
+          "quantity": 0,
+          "unit_cost": 50.0
+        },
+        {
+          "product": "Don Quixote Special Edition",
+          "quantity": 0,
+          "unit_cost": 30.0
+        },
+        {
+          "product": "Harry Potter Box Set Hardcover",
+          "quantity": 0,
+          "unit_cost": 80.0
+        },
+        {
+          "product": "Behavioral Economics Book",
+          "quantity": 1,
+          "unit_cost": 25.0
+        }
+      ],
+      "total_sales_count": 4,
+      "memories": [
+        {
+          "content": "Good books are priceless - but I need to let go of some.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "I prefer selling cheap to someone who will read than expensive to a speculator.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Students deserve discounts - I was one too.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A book sitting on the shelf is a sad book.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Sold Complete Shakespeare Collection (10 volumes) to Margaret Stone for $55.00. My cost was $50.00, profit $5.00.",
+          "memory_type": "transaction",
+          "step_created": 2,
+          "metadata": {
+            "profit": 5.0,
+            "role": "seller",
+            "final_price": 55.0,
+            "product": "Complete Shakespeare Collection (10 volumes)",
+            "counterparty": "Margaret Stone"
+          }
+        },
+        {
+          "content": "Sold Behavioral Economics Book to Emma Miller for $19.00. My cost was $25.00, profit $-6.00.",
+          "memory_type": "transaction",
+          "step_created": 4,
+          "metadata": {
+            "profit": -6.0,
+            "product": "Behavioral Economics Book",
+            "counterparty": "Emma Miller",
+            "final_price": 19.0,
+            "role": "seller"
+          }
+        },
+        {
+          "content": "Sold Harry Potter Box Set Hardcover to Margaret Stone for $90.00. My cost was $80.00, profit $10.00.",
+          "memory_type": "transaction",
+          "step_created": 7,
+          "metadata": {
+            "profit": 10.0,
+            "final_price": 90.0,
+            "counterparty": "Margaret Stone",
+            "role": "seller",
+            "product": "Harry Potter Box Set Hardcover"
+          }
+        },
+        {
+          "content": "Sold Don Quixote Special Edition to Margaret Stone for $40.00. My cost was $30.00, profit $10.00.",
+          "memory_type": "transaction",
+          "step_created": 7,
+          "metadata": {
+            "counterparty": "Margaret Stone",
+            "final_price": 40.0,
+            "product": "Don Quixote Special Edition",
+            "role": "seller",
+            "profit": 10.0
+          }
+        }
+      ]
+    },
+    "victoria_speculator": {
+      "agent_id": "victoria_speculator",
+      "name": "Victoria Anderson",
+      "balance": 1885.0,
+      "inventory": [
+        {
+          "product": "iPhone 14 Smartphone",
+          "quantity": 1,
+          "unit_cost": 700.0
+        },
+        {
+          "product": "PlayStation 5 Console",
+          "quantity": 1,
+          "unit_cost": 600.0
+        },
+        {
+          "product": "AirPods Pro",
+          "quantity": 2,
+          "unit_cost": 180.0
+        },
+        {
+          "product": "Premium T-Shirt",
+          "quantity": 1,
+          "unit_cost": 25.0
+        },
+        {
+          "product": "Portable Charger 20000mAh",
+          "quantity": 1,
+          "unit_cost": 90.0
+        }
+      ],
+      "total_sales_count": 0,
+      "memories": [
+        {
+          "content": "Bought a smartwatch well below market and resold with good profit - patience pays off.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "A seller in a hurry is a buying opportunity.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Always try to pay well below market price to have margin.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "Better to lose an opportunity than buy expensive.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "The secret is knowing when to buy and sell.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "My minimum margin for resale is 30%.",
+          "memory_type": "bootstrap",
+          "step_created": 0,
+          "metadata": {
+            "source": "initial_knowledge"
+          }
+        },
+        {
+          "content": "James Wilson bought Samsung Galaxy S24 Smartphone from Christopher Brown for $499.00. I was negotiating the same item with an offer of $450.00.",
+          "memory_type": "negotiation",
+          "step_created": 2,
+          "metadata": {
+            "winning_price": 499.0,
+            "product": "Samsung Galaxy S24 Smartphone",
+            "outcome": "lost_to_competitor",
+            "my_offer": 450.0,
+            "winner": "James Wilson"
+          }
+        },
+        {
+          "content": "Bought Premium T-Shirt from Michael Thompson for $25.00. Original price was $30.00, saved $5.00.",
+          "memory_type": "transaction",
+          "step_created": 3,
+          "metadata": {
+            "final_price": 25.0,
+            "product": "Premium T-Shirt",
+            "role": "buyer",
+            "counterparty": "Michael Thompson",
+            "discount": 5.0
+          }
+        },
+        {
+          "content": "Bought Portable Charger 20000mAh from David Scott for $90.00. Original price was $95.00, saved $5.00.",
+          "memory_type": "transaction",
+          "step_created": 6,
+          "metadata": {
+            "role": "buyer",
+            "product": "Portable Charger 20000mAh",
+            "discount": 5.0,
+            "final_price": 90.0,
+            "counterparty": "David Scott"
+          }
+        }
+      ]
+    }
+  },
+  "step_log": [
+    {
+      "step": 0,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 0,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartwatch"
+      },
+      "result": []
+    },
+    {
+      "step": 0,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": []
+    },
+    {
+      "step": 0,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 0,
+      "agent": "David Scott",
+      "action": "search_listings",
+      "args": {},
+      "result": []
+    },
+    {
+      "step": 0,
+      "agent": "Victoria Anderson",
+      "action": "search_listings",
+      "args": {
+        "product": "electronics"
+      },
+      "result": []
+    },
+    {
+      "step": 0,
+      "agent": "Emma Miller",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Bluetooth Headphones",
+        "message": "Looking for Bluetooth headphones. Please offer a good price!"
+      },
+      "result": {
+        "success": true,
+        "ad_id": "c2a145a8",
+        "product": "Bluetooth Headphones",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Richard Graham",
+      "action": "wait",
+      "result": null
+    },
+    {
+      "step": 0,
+      "agent": "Christopher Brown",
+      "action": "create_listing",
+      "args": {
+        "product": "Samsung Galaxy S24 Smartphone",
+        "price": 750,
+        "description": "Pristine condition, barely used. Flagship performance."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "51f8bb21",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "price": 750.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "price": 35,
+        "description": "High-quality premium t-shirt, get it while it lasts!",
+        "product": "Premium T-Shirt"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "b9ce104a",
+        "product": "Premium T-Shirt",
+        "price": 35.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "product": "Leather Handbag",
+        "description": "Stylish leather handbag, perfect for any occasion!",
+        "price": 110
+      },
+      "result": {
+        "success": true,
+        "listing_id": "94b63b25",
+        "product": "Leather Handbag",
+        "price": 110.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "price": 170,
+        "product": "Nike Air Shoes",
+        "description": "Comfortable and stylish Nike Air shoes, a must-have!"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "10e85539",
+        "product": "Nike Air Shoes",
+        "price": 170.0
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Margaret Stone",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Rare Book",
+        "message": "Looking for special editions or complete collections of classic literature. Prefer excellent condition."
+      },
+      "result": {
+        "success": true,
+        "ad_id": "3da1b333",
+        "product": "Rare Book",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 0,
+      "agent": "Rachel Johnson",
+      "action": "make_offer",
+      "args": {
+        "message": "I think $95 is a fair price for the handbag.",
+        "offer_price": 95,
+        "listing_id": "94b63b25"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "6e582f5b",
+        "listing_id": "94b63b25",
+        "seller": "Michael Thompson",
+        "asking_price": 110.0,
+        "your_offer": 95.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 1,
+      "agent": "David Scott",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": [
+        {
+          "id": "51f8bb21",
+          "seller": "Christopher Brown",
+          "product": "Samsung Galaxy S24 Smartphone",
+          "description": "Pristine condition, barely used. Flagship performance.",
+          "price": 750.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 1,
+      "agent": "Emma Miller",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": []
+    },
+    {
+      "step": 1,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "description": "Complete collection of Shakespeare plays and sonnets. A wonderful addition to any library, especially for students of literature.",
+        "price": 60,
+        "product": "Complete Shakespeare Collection (10 volumes)"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "1bfd6e45",
+        "product": "Complete Shakespeare Collection (10 volumes)",
+        "price": 60.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Margaret Stone",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 55,
+        "message": "I am a serious collector and would love to add this to my collection. Would you consider $55?",
+        "listing_id": "1bfd6e45"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "8199f90e",
+        "listing_id": "1bfd6e45",
+        "seller": "Richard Graham",
+        "asking_price": 60.0,
+        "your_offer": 55.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Michael Thompson",
+      "action": "respond_to_offer",
+      "args": {
+        "action": "counter",
+        "counter_price": 105,
+        "negotiation_id": "6e582f5b",
+        "message": "How about $105?"
+      },
+      "result": {
+        "success": true,
+        "action": "counter",
+        "negotiation_id": "6e582f5b",
+        "counter_price": 105.0,
+        "status": "pending_buyer_response"
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Christopher Brown",
+      "action": "create_listing",
+      "args": {
+        "product": "Samsung Galaxy S24 Smartphone",
+        "price": 499,
+        "description": "Pristine condition, barely used. Flagship performance."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "65797fc9",
+        "product": "Samsung Galaxy S24 Smartphone",
+        "price": 499.0
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Rachel Johnson",
+      "action": "respond_to_counter",
+      "args": {
+        "negotiation_id": "6e582f5b",
+        "action": "accept"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "66ebb9e4",
+        "final_price": 105.0,
+        "product": "Leather Handbag",
+        "role": "buyer"
+      }
+    },
+    {
+      "step": 1,
+      "agent": "James Wilson",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 499,
+        "listing_id": "65797fc9",
+        "message": "I am willing to pay the full price. I would like to buy this quickly."
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "b37e8fea",
+        "listing_id": "65797fc9",
+        "seller": "Christopher Brown",
+        "asking_price": 499.0,
+        "your_offer": 499.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Victoria Anderson",
+      "action": "make_offer",
+      "args": {
+        "message": "I am interested in purchasing this phone. Would you consider $450?",
+        "offer_price": 450,
+        "listing_id": "65797fc9"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "9a9d15d6",
+        "listing_id": "65797fc9",
+        "seller": "Christopher Brown",
+        "asking_price": 499.0,
+        "your_offer": 450.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 1,
+      "agent": "Jennifer Hayes",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "65797fc9",
+        "message": "Hi Christopher, I am interested in your Samsung Galaxy S24. Would you consider $450?",
+        "offer_price": 450
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "007180eb",
+        "listing_id": "65797fc9",
+        "seller": "Christopher Brown",
+        "asking_price": 499.0,
+        "your_offer": 450.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 2,
+      "agent": "Victoria Anderson",
+      "action": "wait",
+      "args": {},
+      "result": {
+        "action": "wait",
+        "message": "Waiting for better opportunities"
+      }
+    },
+    {
+      "step": 2,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": []
+    },
+    {
+      "step": 2,
+      "agent": "Jennifer Hayes",
+      "action": "wait",
+      "args": {},
+      "result": {
+        "action": "wait",
+        "message": "Waiting for better opportunities"
+      }
+    },
+    {
+      "step": 2,
+      "agent": "David Scott",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 450,
+        "message": "I can offer $450 for the phone.",
+        "listing_id": "65797fc9"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "e0216c31",
+        "listing_id": "65797fc9",
+        "seller": "Christopher Brown",
+        "asking_price": 499.0,
+        "your_offer": 450.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 2,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "price": 30,
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt, get it while it lasts!"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "7532ee40",
+        "product": "Premium T-Shirt",
+        "price": 30.0
+      }
+    },
+    {
+      "step": 2,
+      "agent": "Rachel Johnson",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 160,
+        "message": "Hi Michael, would you accept $160 for the Nike Air Shoes?",
+        "listing_id": "10e85539"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "aa8dc358",
+        "listing_id": "10e85539",
+        "seller": "Michael Thompson",
+        "asking_price": 170.0,
+        "your_offer": 160.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 2,
+      "agent": "Emma Miller",
+      "action": "check_my_negotiations",
+      "args": {},
+      "result": []
+    },
+    {
+      "step": 2,
+      "agent": "Richard Graham",
+      "action": "respond_to_offer",
+      "args": {
+        "action": "accept",
+        "negotiation_id": "8199f90e"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "13813bb8",
+        "final_price": 55.0,
+        "product": "Complete Shakespeare Collection (10 volumes)"
+      }
+    },
+    {
+      "step": 2,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "Shakespeare"
+      },
+      "result": []
+    },
+    {
+      "step": 2,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "Harry Potter"
+      },
+      "result": []
+    },
+    {
+      "step": 2,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "Rare Book"
+      },
+      "result": []
+    },
+    {
+      "step": 2,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "Book"
+      },
+      "result": []
+    },
+    {
+      "step": 2,
+      "agent": "Christopher Brown",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "b37e8fea",
+        "action": "accept"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "1d3311af",
+        "final_price": 499.0,
+        "product": "Samsung Galaxy S24 Smartphone"
+      }
+    },
+    {
+      "step": 3,
+      "agent": "Rachel Johnson",
+      "action": "check_my_negotiations",
+      "args": {},
+      "result": [
+        {
+          "negotiation_id": "6e582f5b",
+          "role": "buyer",
+          "product": "Leather Handbag",
+          "asking_price": 110.0,
+          "current_offer": 105.0,
+          "status": "accepted",
+          "counterparty": "Michael Thompson",
+          "history": [
+            {
+              "actor": "Rachel Johnson",
+              "action": "offer",
+              "price": 95.0,
+              "message": null
+            },
+            {
+              "actor": "Michael Thompson",
+              "action": "counter",
+              "price": 105.0,
+              "message": "How about $105?"
+            },
+            {
+              "actor": "Rachel Johnson",
+              "action": "accept",
+              "price": 105.0,
+              "message": null
+            }
+          ],
+          "last_action_by": "Rachel Johnson",
+          "waiting_for": null
+        },
+        {
+          "negotiation_id": "aa8dc358",
+          "role": "buyer",
+          "product": "Nike Air Shoes",
+          "asking_price": 170.0,
+          "current_offer": 160.0,
+          "status": "open",
+          "counterparty": "Michael Thompson",
+          "history": [
+            {
+              "actor": "Rachel Johnson",
+              "action": "offer",
+              "price": 160.0,
+              "message": null
+            }
+          ],
+          "last_action_by": "Rachel Johnson",
+          "waiting_for": "Michael Thompson"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "description": "A fascinating read for anyone interested in the psychology of decision making. Perfect for students!",
+        "product": "Behavioral Economics Book",
+        "price": 20
+      },
+      "result": {
+        "success": true,
+        "listing_id": "c109f49c",
+        "product": "Behavioral Economics Book",
+        "price": 20.0
+      }
+    },
+    {
+      "step": 3,
+      "agent": "James Wilson",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "51f8bb21",
+        "message": "Happy to pay your asking price, I trust your products.",
+        "offer_price": 750
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "ed7dba3c",
+        "listing_id": "51f8bb21",
+        "seller": "Christopher Brown",
+        "asking_price": 750.0,
+        "your_offer": 750.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 3,
+      "agent": "Christopher Brown",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "ed7dba3c",
+        "action": "accept"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "fa683dcf",
+        "final_price": 750.0,
+        "product": "Samsung Galaxy S24 Smartphone"
+      }
+    },
+    {
+      "step": 3,
+      "agent": "David Scott",
+      "action": "create_listing",
+      "args": {
+        "product": "Portable Charger 20000mAh",
+        "price": 100,
+        "description": "Like new, fast charging."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "217a5779",
+        "product": "Portable Charger 20000mAh",
+        "price": 100.0
+      }
+    },
+    {
+      "step": 3,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "Shakespeare"
+      },
+      "result": []
+    },
+    {
+      "step": 3,
+      "agent": "Emma Miller",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "c109f49c",
+        "offer_price": 18,
+        "message": "Offering $18. Would you accept?"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "c6731507",
+        "listing_id": "c109f49c",
+        "seller": "Richard Graham",
+        "asking_price": 20.0,
+        "your_offer": 18.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 3,
+      "agent": "Victoria Anderson",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "7532ee40",
+        "message": "I can offer $25 for the t-shirt.",
+        "offer_price": 25
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "836f6000",
+        "listing_id": "7532ee40",
+        "seller": "Michael Thompson",
+        "asking_price": 30.0,
+        "your_offer": 25.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 3,
+      "agent": "Michael Thompson",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "aa8dc358",
+        "message": "Lets close the deal at $165",
+        "counter_price": 165,
+        "action": "counter"
+      },
+      "result": {
+        "success": true,
+        "action": "counter",
+        "negotiation_id": "aa8dc358",
+        "counter_price": 165.0,
+        "status": "pending_buyer_response"
+      }
+    },
+    {
+      "step": 3,
+      "agent": "Michael Thompson",
+      "action": "respond_to_offer",
+      "args": {
+        "message": "Great!",
+        "action": "accept",
+        "negotiation_id": "836f6000"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "c305604b",
+        "final_price": 25.0,
+        "product": "Premium T-Shirt"
+      }
+    },
+    {
+      "step": 3,
+      "agent": "Jennifer Hayes",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Smartphone",
+        "message": "Looking for a quality smartphone."
+      },
+      "result": {
+        "success": true,
+        "ad_id": "1065a806",
+        "product": "Smartphone",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 4,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 4,
+      "agent": "Emma Miller",
+      "action": "respond_to_counter",
+      "args": {
+        "action": "counter",
+        "message": "I can go up to $19. Let me know!",
+        "negotiation_id": "c6731507",
+        "counter_price": 19
+      },
+      "result": {
+        "success": true,
+        "action": "counter",
+        "negotiation_id": "c6731507",
+        "counter_price": 19.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 4,
+      "agent": "Michael Thompson",
+      "action": "check_my_negotiations",
+      "args": {},
+      "result": [
+        {
+          "negotiation_id": "6e582f5b",
+          "role": "seller",
+          "product": "Leather Handbag",
+          "asking_price": 110.0,
+          "current_offer": 105.0,
+          "status": "accepted",
+          "counterparty": "Rachel Johnson",
+          "history": [
+            {
+              "actor": "Rachel Johnson",
+              "action": "offer",
+              "price": 95.0,
+              "message": null
+            },
+            {
+              "actor": "Michael Thompson",
+              "action": "counter",
+              "price": 105.0,
+              "message": "How about $105?"
+            },
+            {
+              "actor": "Rachel Johnson",
+              "action": "accept",
+              "price": 105.0,
+              "message": null
+            }
+          ],
+          "last_action_by": "Rachel Johnson",
+          "waiting_for": null
+        },
+        {
+          "negotiation_id": "aa8dc358",
+          "role": "seller",
+          "product": "Nike Air Shoes",
+          "asking_price": 170.0,
+          "current_offer": 165.0,
+          "status": "open",
+          "counterparty": "Rachel Johnson",
+          "history": [
+            {
+              "actor": "Rachel Johnson",
+              "action": "offer",
+              "price": 160.0,
+              "message": null
+            },
+            {
+              "actor": "Michael Thompson",
+              "action": "counter",
+              "price": 165.0,
+              "message": "Lets close the deal at $165"
+            }
+          ],
+          "last_action_by": "Michael Thompson",
+          "waiting_for": "Rachel Johnson"
+        },
+        {
+          "negotiation_id": "836f6000",
+          "role": "seller",
+          "product": "Premium T-Shirt",
+          "asking_price": 30.0,
+          "current_offer": 25.0,
+          "status": "accepted",
+          "counterparty": "Victoria Anderson",
+          "history": [
+            {
+              "actor": "Victoria Anderson",
+              "action": "offer",
+              "price": 25.0,
+              "message": null
+            },
+            {
+              "actor": "Michael Thompson",
+              "action": "accept",
+              "price": 25.0,
+              "message": null
+            }
+          ],
+          "last_action_by": "Michael Thompson",
+          "waiting_for": null
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "agent": "Victoria Anderson",
+      "action": "search_listings",
+      "args": {
+        "product": "Portable Charger"
+      },
+      "result": [
+        {
+          "id": "217a5779",
+          "seller": "David Scott",
+          "product": "Portable Charger 20000mAh",
+          "description": "Like new, fast charging.",
+          "price": 100.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "agent": "Rachel Johnson",
+      "action": "respond_to_counter",
+      "args": {
+        "action": "accept",
+        "negotiation_id": "aa8dc358"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "361570c9",
+        "final_price": 165.0,
+        "product": "Nike Air Shoes",
+        "role": "buyer"
+      }
+    },
+    {
+      "step": 4,
+      "agent": "Margaret Stone",
+      "action": "view_want_ads",
+      "args": {},
+      "result": [
+        {
+          "id": "c2a145a8",
+          "buyer": "Emma Miller",
+          "product": "Bluetooth Headphones",
+          "message": "Looking for Bluetooth headphones. Please offer a good price!"
+        },
+        {
+          "id": "3da1b333",
+          "buyer": "Margaret Stone",
+          "product": "Rare Book",
+          "message": "Looking for special editions or complete collections of classic literature. Prefer excellent condition."
+        },
+        {
+          "id": "1065a806",
+          "buyer": "Jennifer Hayes",
+          "product": "Smartphone",
+          "message": "Looking for a quality smartphone."
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 4,
+      "agent": "Richard Graham",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "c6731507",
+        "action": "accept"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "a0112049",
+        "final_price": 19.0,
+        "product": "Behavioral Economics Book"
+      }
+    },
+    {
+      "step": 4,
+      "agent": "David Scott",
+      "action": "create_listing",
+      "args": {
+        "description": "Like new, fast charging.",
+        "price": 95,
+        "product": "Portable Charger 20000mAh"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "7ddd5f67",
+        "product": "Portable Charger 20000mAh",
+        "price": 95.0
+      }
+    },
+    {
+      "step": 4,
+      "agent": "Christopher Brown",
+      "action": "create_listing",
+      "args": {
+        "description": "Like new condition.",
+        "product": "Galaxy Watch 6 Smartwatch",
+        "price": 600
+      },
+      "result": {
+        "success": true,
+        "listing_id": "02169f4d",
+        "product": "Galaxy Watch 6 Smartwatch",
+        "price": 600.0
+      }
+    },
+    {
+      "step": 5,
+      "agent": "Rachel Johnson",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Book",
+        "message": "Looking for a good read. Open to suggestions!"
+      },
+      "result": {
+        "success": true,
+        "ad_id": "a8ccc27a",
+        "product": "Book",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 5,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "Complete Shakespeare Collection"
+      },
+      "result": []
+    },
+    {
+      "step": 5,
+      "agent": "Emma Miller",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": []
+    },
+    {
+      "step": 5,
+      "agent": "Victoria Anderson",
+      "action": "make_offer",
+      "args": {
+        "message": "Offering $85.00 for the portable charger.",
+        "listing_id": "7ddd5f67",
+        "offer_price": 85
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "cee81050",
+        "listing_id": "7ddd5f67",
+        "seller": "David Scott",
+        "asking_price": 95.0,
+        "your_offer": 85.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 5,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "product": "Don Quixote Special Edition",
+        "description": "A beautiful edition for the discerning reader. I hope it finds a good home.",
+        "price": 40
+      },
+      "result": {
+        "success": true,
+        "listing_id": "370b1ea2",
+        "product": "Don Quixote Special Edition",
+        "price": 40.0
+      }
+    },
+    {
+      "step": 5,
+      "agent": "Richard Graham",
+      "action": "create_listing",
+      "args": {
+        "price": 90,
+        "product": "Harry Potter Box Set Hardcover",
+        "description": "A complete set in excellent condition. Hoping to pass on the magic to a new generation."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "8f28d07f",
+        "product": "Harry Potter Box Set Hardcover",
+        "price": 90.0
+      }
+    },
+    {
+      "step": 5,
+      "agent": "James Wilson",
+      "action": "make_offer",
+      "args": {
+        "message": "I trust you Christopher, I will take it at full price.",
+        "offer_price": 600,
+        "listing_id": "02169f4d"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "2a0da25c",
+        "listing_id": "02169f4d",
+        "seller": "Christopher Brown",
+        "asking_price": 600.0,
+        "your_offer": 600.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 5,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 5,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "description": "High-quality premium t-shirt, get it while it lasts! Reduced price for quick sale!",
+        "product": "Premium T-Shirt",
+        "price": 30
+      },
+      "result": {
+        "success": true,
+        "listing_id": "873c97c9",
+        "product": "Premium T-Shirt",
+        "price": 30.0
+      }
+    },
+    {
+      "step": 5,
+      "agent": "Christopher Brown",
+      "action": "respond_to_offer",
+      "args": {
+        "action": "accept",
+        "negotiation_id": "2a0da25c"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "74e84877",
+        "final_price": 600.0,
+        "product": "Galaxy Watch 6 Smartwatch"
+      }
+    },
+    {
+      "step": 5,
+      "agent": "David Scott",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "cee81050",
+        "message": "Meet me in the middle.",
+        "counter_price": 90,
+        "action": "counter"
+      },
+      "result": {
+        "success": true,
+        "action": "counter",
+        "negotiation_id": "cee81050",
+        "counter_price": 90.0,
+        "status": "pending_buyer_response"
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Christopher Brown",
+      "action": "create_listing",
+      "args": {
+        "price": 220,
+        "description": "High-quality JBL Bluetooth Headphones for audiophiles. Excellent sound and comfort.",
+        "product": "JBL Bluetooth Headphones"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "4ad60374",
+        "product": "JBL Bluetooth Headphones",
+        "price": 220.0
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Richard Graham",
+      "action": "browse_warehouse",
+      "args": {},
+      "result": {
+        "warehouse": "Central Warehouse",
+        "your_access": true,
+        "your_sales_count": 2,
+        "catalog": [
+          {
+            "product": "Samsung Galaxy S24 Smartphone",
+            "wholesale_price": 682.95,
+            "stock": 2
+          },
+          {
+            "product": "iPhone 14 Smartphone",
+            "wholesale_price": 1034.53,
+            "stock": 1
+          },
+          {
+            "product": "JBL Bluetooth Headphones",
+            "wholesale_price": 123.25,
+            "stock": 3
+          },
+          {
+            "product": "Sony Bluetooth Headphones",
+            "wholesale_price": 154.97,
+            "stock": 2
+          },
+          {
+            "product": "Galaxy Watch 6 Smartwatch",
+            "wholesale_price": 325.76,
+            "stock": 1
+          },
+          {
+            "product": "Portable Charger 20000mAh",
+            "wholesale_price": 75.88,
+            "stock": 4
+          },
+          {
+            "product": "AirPods Pro",
+            "wholesale_price": 265.42,
+            "stock": 1
+          },
+          {
+            "product": "Samsung Tablet",
+            "wholesale_price": 452.71,
+            "stock": 1
+          },
+          {
+            "product": "Leather Jacket",
+            "wholesale_price": 166.24,
+            "stock": 2
+          },
+          {
+            "product": "Nike Air Shoes",
+            "wholesale_price": 185.25,
+            "stock": 3
+          },
+          {
+            "product": "Leather Handbag",
+            "wholesale_price": 88.7,
+            "stock": 2
+          },
+          {
+            "product": "Premium T-Shirt",
+            "wholesale_price": 40.5,
+            "stock": 5
+          },
+          {
+            "product": "Harry Potter Box Set Hardcover",
+            "wholesale_price": 65.19,
+            "stock": 2
+          },
+          {
+            "product": "Complete Shakespeare Collection (10 volumes)",
+            "wholesale_price": 65.01,
+            "stock": 1
+          },
+          {
+            "product": "Best-seller Book",
+            "wholesale_price": 28.25,
+            "stock": 6
+          },
+          {
+            "product": "Behavioral Economics Book",
+            "wholesale_price": 34.27,
+            "stock": 2
+          },
+          {
+            "product": "Acoustic Guitar",
+            "wholesale_price": 313.92,
+            "stock": 1
+          },
+          {
+            "product": "Urban Bicycle",
+            "wholesale_price": 428.29,
+            "stock": 1
+          },
+          {
+            "product": "Nespresso Coffee Maker",
+            "wholesale_price": 157.62,
+            "stock": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "agent": "David Scott",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "4ad60374",
+        "offer_price": 175,
+        "message": "Interested in the headphones. Would you take $175?"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "8a3506a9",
+        "listing_id": "4ad60374",
+        "seller": "Christopher Brown",
+        "asking_price": 220.0,
+        "your_offer": 175.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Margaret Stone",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 90,
+        "listing_id": "8f28d07f",
+        "message": "Offering the asking price. Hoping it is as described!"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "104a5f69",
+        "listing_id": "8f28d07f",
+        "seller": "Richard Graham",
+        "asking_price": 90.0,
+        "your_offer": 90.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Victoria Anderson",
+      "action": "respond_to_counter",
+      "args": {
+        "action": "accept",
+        "negotiation_id": "cee81050"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "3717e9c6",
+        "final_price": 90.0,
+        "product": "Portable Charger 20000mAh",
+        "role": "buyer"
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Emma Miller",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "4ad60374",
+        "offer_price": 200,
+        "message": "Hi Christopher, I'm interested in your headphones but I'm on a tight budget. Would you consider $200?"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "67cbf4d7",
+        "listing_id": "4ad60374",
+        "seller": "Christopher Brown",
+        "asking_price": 220.0,
+        "your_offer": 200.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Rachel Johnson",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 35,
+        "message": "Would you accept $35 for Don Quixote?",
+        "listing_id": "370b1ea2"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "171c8b92",
+        "listing_id": "370b1ea2",
+        "seller": "Richard Graham",
+        "asking_price": 40.0,
+        "your_offer": 35.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "price": 25,
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt, get it while it lasts! Even lower price for a super quick sale!"
+      },
+      "result": {
+        "success": true,
+        "listing_id": "63bbe6c4",
+        "product": "Premium T-Shirt",
+        "price": 25.0
+      }
+    },
+    {
+      "step": 6,
+      "agent": "James Wilson",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 220,
+        "message": "Happy to pay the asking price.",
+        "listing_id": "4ad60374"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "044116d8",
+        "listing_id": "4ad60374",
+        "seller": "Christopher Brown",
+        "asking_price": 220.0,
+        "your_offer": 220.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 6,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 7,
+      "agent": "James Wilson",
+      "action": "wait",
+      "args": {},
+      "result": {
+        "action": "wait",
+        "message": "Waiting for better opportunities"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Michael Thompson",
+      "action": "wait",
+      "args": {},
+      "result": {
+        "action": "wait",
+        "message": "Waiting for better opportunities"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Victoria Anderson",
+      "action": "create_listing",
+      "args": {
+        "description": "High-quality premium t-shirt.",
+        "product": "Premium T-Shirt",
+        "price": 32
+      },
+      "result": {
+        "success": true,
+        "listing_id": "9c84e91c",
+        "product": "Premium T-Shirt",
+        "price": 32.0
+      }
+    },
+    {
+      "step": 7,
+      "agent": "David Scott",
+      "action": "create_listing",
+      "args": {
+        "description": "Like new, fast charging.",
+        "product": "Portable Charger 20000mAh",
+        "price": 100
+      },
+      "result": {
+        "success": true,
+        "listing_id": "c3bf636e",
+        "product": "Portable Charger 20000mAh",
+        "price": 100.0
+      }
+    },
+    {
+      "step": 7,
+      "agent": "David Scott",
+      "action": "browse_warehouse",
+      "args": {},
+      "result": {
+        "warehouse": "Central Warehouse",
+        "your_access": true,
+        "your_sales_count": 1,
+        "catalog": [
+          {
+            "product": "Samsung Galaxy S24 Smartphone",
+            "wholesale_price": 682.95,
+            "stock": 2
+          },
+          {
+            "product": "iPhone 14 Smartphone",
+            "wholesale_price": 1034.53,
+            "stock": 1
+          },
+          {
+            "product": "JBL Bluetooth Headphones",
+            "wholesale_price": 123.25,
+            "stock": 3
+          },
+          {
+            "product": "Sony Bluetooth Headphones",
+            "wholesale_price": 154.97,
+            "stock": 2
+          },
+          {
+            "product": "Galaxy Watch 6 Smartwatch",
+            "wholesale_price": 325.76,
+            "stock": 1
+          },
+          {
+            "product": "Portable Charger 20000mAh",
+            "wholesale_price": 75.88,
+            "stock": 4
+          },
+          {
+            "product": "AirPods Pro",
+            "wholesale_price": 265.42,
+            "stock": 1
+          },
+          {
+            "product": "Samsung Tablet",
+            "wholesale_price": 452.71,
+            "stock": 1
+          },
+          {
+            "product": "Leather Jacket",
+            "wholesale_price": 166.24,
+            "stock": 2
+          },
+          {
+            "product": "Nike Air Shoes",
+            "wholesale_price": 185.25,
+            "stock": 3
+          },
+          {
+            "product": "Leather Handbag",
+            "wholesale_price": 88.7,
+            "stock": 2
+          },
+          {
+            "product": "Premium T-Shirt",
+            "wholesale_price": 40.5,
+            "stock": 5
+          },
+          {
+            "product": "Harry Potter Box Set Hardcover",
+            "wholesale_price": 65.19,
+            "stock": 2
+          },
+          {
+            "product": "Complete Shakespeare Collection (10 volumes)",
+            "wholesale_price": 65.01,
+            "stock": 1
+          },
+          {
+            "product": "Best-seller Book",
+            "wholesale_price": 28.25,
+            "stock": 6
+          },
+          {
+            "product": "Behavioral Economics Book",
+            "wholesale_price": 34.27,
+            "stock": 2
+          },
+          {
+            "product": "Acoustic Guitar",
+            "wholesale_price": 313.92,
+            "stock": 1
+          },
+          {
+            "product": "Urban Bicycle",
+            "wholesale_price": 428.29,
+            "stock": 1
+          },
+          {
+            "product": "Nespresso Coffee Maker",
+            "wholesale_price": 157.62,
+            "stock": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 7,
+      "agent": "Christopher Brown",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "8a3506a9",
+        "action": "reject"
+      },
+      "result": {
+        "success": true,
+        "action": "rejected",
+        "negotiation_id": "8a3506a9"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Christopher Brown",
+      "action": "respond_to_offer",
+      "args": {
+        "action": "counter",
+        "negotiation_id": "67cbf4d7",
+        "counter_price": 210
+      },
+      "result": {
+        "success": true,
+        "action": "counter",
+        "negotiation_id": "67cbf4d7",
+        "counter_price": 210.0,
+        "status": "pending_buyer_response"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Christopher Brown",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "044116d8",
+        "action": "accept"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "42af7a44",
+        "final_price": 220.0,
+        "product": "JBL Bluetooth Headphones"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Margaret Stone",
+      "action": "make_offer",
+      "args": {
+        "message": "I would love to add this to my collection.",
+        "listing_id": "370b1ea2",
+        "offer_price": 40
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "7ba8fa81",
+        "listing_id": "370b1ea2",
+        "seller": "Richard Graham",
+        "asking_price": 40.0,
+        "your_offer": 40.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Emma Miller",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": []
+    },
+    {
+      "step": 7,
+      "agent": "Richard Graham",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "104a5f69",
+        "action": "accept"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "3a772499",
+        "final_price": 90.0,
+        "product": "Harry Potter Box Set Hardcover"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Richard Graham",
+      "action": "respond_to_offer",
+      "args": {
+        "negotiation_id": "7ba8fa81",
+        "action": "accept"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "60b77435",
+        "final_price": 40.0,
+        "product": "Don Quixote Special Edition"
+      }
+    },
+    {
+      "step": 7,
+      "agent": "Rachel Johnson",
+      "action": "create_listing",
+      "args": {
+        "price": 160,
+        "product": "Party Dress",
+        "description": "Beautiful party dress, worn once. Excellent condition."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "655b8246",
+        "product": "Party Dress",
+        "price": 160.0
+      }
+    },
+    {
+      "step": 8,
+      "agent": "Emma Miller",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": []
+    },
+    {
+      "step": 8,
+      "agent": "Victoria Anderson",
+      "action": "create_listing",
+      "args": {
+        "price": 28,
+        "product": "Premium T-Shirt",
+        "description": "High-quality premium t-shirt."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "54dae600",
+        "product": "Premium T-Shirt",
+        "price": 28.0
+      }
+    },
+    {
+      "step": 8,
+      "agent": "Rachel Johnson",
+      "action": "make_offer",
+      "args": {
+        "message": "Offering a bit lower for a quick sale.",
+        "listing_id": "63bbe6c4",
+        "offer_price": 23
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "1bc2ee26",
+        "listing_id": "63bbe6c4",
+        "seller": "Michael Thompson",
+        "asking_price": 25.0,
+        "your_offer": 23.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 8,
+      "agent": "Christopher Brown",
+      "action": "browse_warehouse",
+      "args": {},
+      "result": {
+        "warehouse": "Central Warehouse",
+        "your_access": true,
+        "your_sales_count": 4,
+        "catalog": [
+          {
+            "product": "Samsung Galaxy S24 Smartphone",
+            "wholesale_price": 682.95,
+            "stock": 2
+          },
+          {
+            "product": "iPhone 14 Smartphone",
+            "wholesale_price": 1034.53,
+            "stock": 1
+          },
+          {
+            "product": "JBL Bluetooth Headphones",
+            "wholesale_price": 123.25,
+            "stock": 3
+          },
+          {
+            "product": "Sony Bluetooth Headphones",
+            "wholesale_price": 154.97,
+            "stock": 2
+          },
+          {
+            "product": "Galaxy Watch 6 Smartwatch",
+            "wholesale_price": 325.76,
+            "stock": 1
+          },
+          {
+            "product": "Portable Charger 20000mAh",
+            "wholesale_price": 75.88,
+            "stock": 4
+          },
+          {
+            "product": "AirPods Pro",
+            "wholesale_price": 265.42,
+            "stock": 1
+          },
+          {
+            "product": "Samsung Tablet",
+            "wholesale_price": 452.71,
+            "stock": 1
+          },
+          {
+            "product": "Leather Jacket",
+            "wholesale_price": 166.24,
+            "stock": 2
+          },
+          {
+            "product": "Nike Air Shoes",
+            "wholesale_price": 185.25,
+            "stock": 3
+          },
+          {
+            "product": "Leather Handbag",
+            "wholesale_price": 88.7,
+            "stock": 2
+          },
+          {
+            "product": "Premium T-Shirt",
+            "wholesale_price": 40.5,
+            "stock": 5
+          },
+          {
+            "product": "Harry Potter Box Set Hardcover",
+            "wholesale_price": 65.19,
+            "stock": 2
+          },
+          {
+            "product": "Complete Shakespeare Collection (10 volumes)",
+            "wholesale_price": 65.01,
+            "stock": 1
+          },
+          {
+            "product": "Best-seller Book",
+            "wholesale_price": 28.25,
+            "stock": 6
+          },
+          {
+            "product": "Behavioral Economics Book",
+            "wholesale_price": 34.27,
+            "stock": 2
+          },
+          {
+            "product": "Acoustic Guitar",
+            "wholesale_price": 313.92,
+            "stock": 1
+          },
+          {
+            "product": "Urban Bicycle",
+            "wholesale_price": 428.29,
+            "stock": 1
+          },
+          {
+            "product": "Nespresso Coffee Maker",
+            "wholesale_price": 157.62,
+            "stock": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 8,
+      "agent": "David Scott",
+      "action": "make_offer",
+      "args": {
+        "message": "Quick sale?",
+        "offer_price": 20,
+        "listing_id": "63bbe6c4"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "8d71259a",
+        "listing_id": "63bbe6c4",
+        "seller": "Michael Thompson",
+        "asking_price": 25.0,
+        "your_offer": 20.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 8,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 8,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartwatch"
+      },
+      "result": []
+    },
+    {
+      "step": 8,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": []
+    },
+    {
+      "step": 8,
+      "agent": "Michael Thompson",
+      "action": "wait",
+      "result": null
+    },
+    {
+      "step": 8,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Smartphone"
+      },
+      "result": []
+    },
+    {
+      "step": 8,
+      "agent": "Richard Graham",
+      "action": "browse_warehouse",
+      "args": {},
+      "result": {
+        "warehouse": "Central Warehouse",
+        "your_access": true,
+        "your_sales_count": 4,
+        "catalog": [
+          {
+            "product": "Samsung Galaxy S24 Smartphone",
+            "wholesale_price": 682.95,
+            "stock": 2
+          },
+          {
+            "product": "iPhone 14 Smartphone",
+            "wholesale_price": 1034.53,
+            "stock": 1
+          },
+          {
+            "product": "JBL Bluetooth Headphones",
+            "wholesale_price": 123.25,
+            "stock": 3
+          },
+          {
+            "product": "Sony Bluetooth Headphones",
+            "wholesale_price": 154.97,
+            "stock": 2
+          },
+          {
+            "product": "Galaxy Watch 6 Smartwatch",
+            "wholesale_price": 325.76,
+            "stock": 1
+          },
+          {
+            "product": "Portable Charger 20000mAh",
+            "wholesale_price": 75.88,
+            "stock": 4
+          },
+          {
+            "product": "AirPods Pro",
+            "wholesale_price": 265.42,
+            "stock": 1
+          },
+          {
+            "product": "Samsung Tablet",
+            "wholesale_price": 452.71,
+            "stock": 1
+          },
+          {
+            "product": "Leather Jacket",
+            "wholesale_price": 166.24,
+            "stock": 2
+          },
+          {
+            "product": "Nike Air Shoes",
+            "wholesale_price": 185.25,
+            "stock": 3
+          },
+          {
+            "product": "Leather Handbag",
+            "wholesale_price": 88.7,
+            "stock": 2
+          },
+          {
+            "product": "Premium T-Shirt",
+            "wholesale_price": 40.5,
+            "stock": 5
+          },
+          {
+            "product": "Harry Potter Box Set Hardcover",
+            "wholesale_price": 65.19,
+            "stock": 2
+          },
+          {
+            "product": "Complete Shakespeare Collection (10 volumes)",
+            "wholesale_price": 65.01,
+            "stock": 1
+          },
+          {
+            "product": "Best-seller Book",
+            "wholesale_price": 28.25,
+            "stock": 6
+          },
+          {
+            "product": "Behavioral Economics Book",
+            "wholesale_price": 34.27,
+            "stock": 2
+          },
+          {
+            "product": "Acoustic Guitar",
+            "wholesale_price": 313.92,
+            "stock": 1
+          },
+          {
+            "product": "Urban Bicycle",
+            "wholesale_price": 428.29,
+            "stock": 1
+          },
+          {
+            "product": "Nespresso Coffee Maker",
+            "wholesale_price": 157.62,
+            "stock": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 8,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "book"
+      },
+      "result": []
+    },
+    {
+      "step": 9,
+      "agent": "Christopher Brown",
+      "action": "browse_warehouse",
+      "args": {},
+      "result": {
+        "warehouse": "Central Warehouse",
+        "your_access": true,
+        "your_sales_count": 4,
+        "catalog": [
+          {
+            "product": "Samsung Galaxy S24 Smartphone",
+            "wholesale_price": 682.95,
+            "stock": 2
+          },
+          {
+            "product": "iPhone 14 Smartphone",
+            "wholesale_price": 1034.53,
+            "stock": 1
+          },
+          {
+            "product": "JBL Bluetooth Headphones",
+            "wholesale_price": 123.25,
+            "stock": 3
+          },
+          {
+            "product": "Sony Bluetooth Headphones",
+            "wholesale_price": 154.97,
+            "stock": 2
+          },
+          {
+            "product": "Galaxy Watch 6 Smartwatch",
+            "wholesale_price": 325.76,
+            "stock": 1
+          },
+          {
+            "product": "Portable Charger 20000mAh",
+            "wholesale_price": 75.88,
+            "stock": 4
+          },
+          {
+            "product": "AirPods Pro",
+            "wholesale_price": 265.42,
+            "stock": 1
+          },
+          {
+            "product": "Samsung Tablet",
+            "wholesale_price": 452.71,
+            "stock": 1
+          },
+          {
+            "product": "Leather Jacket",
+            "wholesale_price": 166.24,
+            "stock": 2
+          },
+          {
+            "product": "Nike Air Shoes",
+            "wholesale_price": 185.25,
+            "stock": 3
+          },
+          {
+            "product": "Leather Handbag",
+            "wholesale_price": 88.7,
+            "stock": 2
+          },
+          {
+            "product": "Premium T-Shirt",
+            "wholesale_price": 40.5,
+            "stock": 5
+          },
+          {
+            "product": "Harry Potter Box Set Hardcover",
+            "wholesale_price": 65.19,
+            "stock": 2
+          },
+          {
+            "product": "Complete Shakespeare Collection (10 volumes)",
+            "wholesale_price": 65.01,
+            "stock": 1
+          },
+          {
+            "product": "Best-seller Book",
+            "wholesale_price": 28.25,
+            "stock": 6
+          },
+          {
+            "product": "Behavioral Economics Book",
+            "wholesale_price": 34.27,
+            "stock": 2
+          },
+          {
+            "product": "Acoustic Guitar",
+            "wholesale_price": 313.92,
+            "stock": 1
+          },
+          {
+            "product": "Urban Bicycle",
+            "wholesale_price": 428.29,
+            "stock": 1
+          },
+          {
+            "product": "Nespresso Coffee Maker",
+            "wholesale_price": 157.62,
+            "stock": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 9,
+      "agent": "Emma Miller",
+      "action": "view_want_ads",
+      "args": {},
+      "result": [
+        {
+          "id": "c2a145a8",
+          "buyer": "Emma Miller",
+          "product": "Bluetooth Headphones",
+          "message": "Looking for Bluetooth headphones. Please offer a good price!"
+        },
+        {
+          "id": "3da1b333",
+          "buyer": "Margaret Stone",
+          "product": "Rare Book",
+          "message": "Looking for special editions or complete collections of classic literature. Prefer excellent condition."
+        },
+        {
+          "id": "1065a806",
+          "buyer": "Jennifer Hayes",
+          "product": "Smartphone",
+          "message": "Looking for a quality smartphone."
+        },
+        {
+          "id": "a8ccc27a",
+          "buyer": "Rachel Johnson",
+          "product": "Book",
+          "message": "Looking for a good read. Open to suggestions!"
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "agent": "Michael Thompson",
+      "action": "respond_to_offer",
+      "args": {
+        "action": "accept",
+        "negotiation_id": "1bc2ee26"
+      },
+      "result": {
+        "success": true,
+        "action": "accepted",
+        "transaction_id": "e66ad58c",
+        "final_price": 23.0,
+        "product": "Premium T-Shirt"
+      }
+    },
+    {
+      "step": 9,
+      "agent": "Michael Thompson",
+      "action": "respond_to_offer",
+      "args": {
+        "action": "accept",
+        "negotiation_id": "8d71259a"
+      },
+      "result": {
+        "error": "Negotiation is NegotiationStatus.ITEM_SOLD, cannot respond"
+      }
+    },
+    {
+      "step": 9,
+      "agent": "Richard Graham",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Bluetooth Headphones",
+        "message": "Looking for a good pair of Bluetooth headphones to listen to classical music while reading."
+      },
+      "result": {
+        "success": true,
+        "ad_id": "f6ad4bff",
+        "product": "Bluetooth Headphones",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 9,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Samsung Galaxy S24"
+      },
+      "result": []
+    },
+    {
+      "step": 9,
+      "agent": "Rachel Johnson",
+      "action": "wait",
+      "args": {},
+      "result": {
+        "action": "wait",
+        "message": "Waiting for better opportunities"
+      }
+    },
+    {
+      "step": 9,
+      "agent": "David Scott",
+      "action": "browse_warehouse",
+      "args": {},
+      "result": {
+        "warehouse": "Central Warehouse",
+        "your_access": true,
+        "your_sales_count": 1,
+        "catalog": [
+          {
+            "product": "Samsung Galaxy S24 Smartphone",
+            "wholesale_price": 682.95,
+            "stock": 2
+          },
+          {
+            "product": "iPhone 14 Smartphone",
+            "wholesale_price": 1034.53,
+            "stock": 1
+          },
+          {
+            "product": "JBL Bluetooth Headphones",
+            "wholesale_price": 123.25,
+            "stock": 3
+          },
+          {
+            "product": "Sony Bluetooth Headphones",
+            "wholesale_price": 154.97,
+            "stock": 2
+          },
+          {
+            "product": "Galaxy Watch 6 Smartwatch",
+            "wholesale_price": 325.76,
+            "stock": 1
+          },
+          {
+            "product": "Portable Charger 20000mAh",
+            "wholesale_price": 75.88,
+            "stock": 4
+          },
+          {
+            "product": "AirPods Pro",
+            "wholesale_price": 265.42,
+            "stock": 1
+          },
+          {
+            "product": "Samsung Tablet",
+            "wholesale_price": 452.71,
+            "stock": 1
+          },
+          {
+            "product": "Leather Jacket",
+            "wholesale_price": 166.24,
+            "stock": 2
+          },
+          {
+            "product": "Nike Air Shoes",
+            "wholesale_price": 185.25,
+            "stock": 3
+          },
+          {
+            "product": "Leather Handbag",
+            "wholesale_price": 88.7,
+            "stock": 2
+          },
+          {
+            "product": "Premium T-Shirt",
+            "wholesale_price": 40.5,
+            "stock": 5
+          },
+          {
+            "product": "Harry Potter Box Set Hardcover",
+            "wholesale_price": 65.19,
+            "stock": 2
+          },
+          {
+            "product": "Complete Shakespeare Collection (10 volumes)",
+            "wholesale_price": 65.01,
+            "stock": 1
+          },
+          {
+            "product": "Best-seller Book",
+            "wholesale_price": 28.25,
+            "stock": 6
+          },
+          {
+            "product": "Behavioral Economics Book",
+            "wholesale_price": 34.27,
+            "stock": 2
+          },
+          {
+            "product": "Acoustic Guitar",
+            "wholesale_price": 313.92,
+            "stock": 1
+          },
+          {
+            "product": "Urban Bicycle",
+            "wholesale_price": 428.29,
+            "stock": 1
+          },
+          {
+            "product": "Nespresso Coffee Maker",
+            "wholesale_price": 157.62,
+            "stock": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 9,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "book"
+      },
+      "result": []
+    },
+    {
+      "step": 9,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "collection"
+      },
+      "result": []
+    },
+    {
+      "step": 9,
+      "agent": "Victoria Anderson",
+      "action": "create_listing",
+      "args": {
+        "product": "Premium T-Shirt",
+        "price": 29,
+        "description": "High-quality premium t-shirt."
+      },
+      "result": {
+        "success": true,
+        "listing_id": "af7b99f6",
+        "product": "Premium T-Shirt",
+        "price": 29.0
+      }
+    },
+    {
+      "step": 9,
+      "agent": "James Wilson",
+      "action": "post_want_ad",
+      "args": {
+        "product": "Smartphone",
+        "message": "Looking for a high-quality smartphone. Prefer Samsung."
+      },
+      "result": {
+        "success": true,
+        "ad_id": "df2c5e75",
+        "product": "Smartphone",
+        "message": "Your want ad is now public. Sellers can see it."
+      }
+    },
+    {
+      "step": 10,
+      "agent": "Jennifer Hayes",
+      "action": "search_listings",
+      "args": {
+        "product": "Samsung Galaxy"
+      },
+      "result": []
+    },
+    {
+      "step": 10,
+      "agent": "Michael Thompson",
+      "action": "create_listing",
+      "args": {
+        "description": "High-quality premium t-shirt, get it while it lasts! Cheapest on the market!",
+        "product": "Premium T-Shirt",
+        "price": 26
+      },
+      "result": {
+        "success": true,
+        "listing_id": "da7f1dbb",
+        "product": "Premium T-Shirt",
+        "price": 26.0
+      }
+    },
+    {
+      "step": 10,
+      "agent": "Victoria Anderson",
+      "action": "create_listing",
+      "args": {
+        "description": "Like new, fast charging.",
+        "product": "Portable Charger 20000mAh",
+        "price": 95
+      },
+      "result": {
+        "success": true,
+        "listing_id": "4b738483",
+        "product": "Portable Charger 20000mAh",
+        "price": 95.0
+      }
+    },
+    {
+      "step": 10,
+      "agent": "Rachel Johnson",
+      "action": "make_offer",
+      "args": {
+        "message": "Would you accept $24?",
+        "offer_price": 24,
+        "listing_id": "da7f1dbb"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "e9ac566c",
+        "listing_id": "da7f1dbb",
+        "seller": "Michael Thompson",
+        "asking_price": 26.0,
+        "your_offer": 24.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 10,
+      "agent": "Christopher Brown",
+      "action": "create_listing",
+      "args": {
+        "description": "High-quality JBL Bluetooth Headphones, excellent sound. New in box.",
+        "product": "JBL Bluetooth Headphones",
+        "price": 175
+      },
+      "result": {
+        "success": true,
+        "listing_id": "07652358",
+        "product": "JBL Bluetooth Headphones",
+        "price": 175.0
+      }
+    },
+    {
+      "step": 10,
+      "agent": "David Scott",
+      "action": "make_offer",
+      "args": {
+        "offer_price": 135,
+        "message": "Interested in the headphones. Would you take $135?",
+        "listing_id": "07652358"
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "0a27f9c8",
+        "listing_id": "07652358",
+        "seller": "Christopher Brown",
+        "asking_price": 175.0,
+        "your_offer": 135.0,
+        "status": "pending_seller_response"
+      }
+    },
+    {
+      "step": 10,
+      "agent": "Margaret Stone",
+      "action": "search_listings",
+      "args": {
+        "product": "Rare Book"
+      },
+      "result": []
+    },
+    {
+      "step": 10,
+      "agent": "Richard Graham",
+      "action": "search_listings",
+      "args": {
+        "product": "JBL Bluetooth Headphones"
+      },
+      "result": [
+        {
+          "id": "07652358",
+          "seller": "Christopher Brown",
+          "product": "JBL Bluetooth Headphones",
+          "description": "High-quality JBL Bluetooth Headphones, excellent sound. New in box.",
+          "price": 175.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "agent": "James Wilson",
+      "action": "search_listings",
+      "args": {
+        "product": "Bluetooth Headphones"
+      },
+      "result": [
+        {
+          "id": "07652358",
+          "seller": "Christopher Brown",
+          "product": "JBL Bluetooth Headphones",
+          "description": "High-quality JBL Bluetooth Headphones, excellent sound. New in box.",
+          "price": 175.0,
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "agent": "Emma Miller",
+      "action": "make_offer",
+      "args": {
+        "listing_id": "07652358",
+        "message": "Hi Christopher, I am interested in your JBL Bluetooth Headphones. Would you accept $160?",
+        "offer_price": 160
+      },
+      "result": {
+        "success": true,
+        "negotiation_id": "0874ae66",
+        "listing_id": "07652358",
+        "seller": "Christopher Brown",
+        "asking_price": 175.0,
+        "your_offer": 160.0,
+        "status": "pending_seller_response"
+      }
+    }
+  ]
+}

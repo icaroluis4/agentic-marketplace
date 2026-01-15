@@ -1,0 +1,8 @@
+Evidence of fulfillment of the challenge requirements:
+https://youtu.be/_Cj2lLVrJRo -- Video
+
+https://youtu.be/QCNCKeq-mvU -- Video Checkpoint use
+
+data\checkpoints -- Checkpoints
+data\logs -- Logs
+data\ledger.jsonl -- Completed Transactions
