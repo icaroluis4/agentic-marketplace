@@ -292,7 +292,7 @@ Buyers can post **want ads** announcing what they're looking for:
 | **Expiration** | Manual removal by agent |
 | **Purpose** | Signal demand to potential sellers |
 
-**Why no budget visibility?** Preserves negotiation dynamics—sellers see demand exists but must discover price through offers.
+**Why no budget visibility?** Preserves negotiation dynamics, sellers see demand exists but must discover price through offers.
 
 **Expected economic cycle:**
 ```
